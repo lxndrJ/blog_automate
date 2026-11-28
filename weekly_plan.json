@@ -94,7 +94,9 @@
         "endloses Nichts"
       ],
       "feeling": "Das Knirschen von groben Salzkristallen unter schweren Gummisohlen.",
-      "image_query": "salt lake asphalt road dry palm leaves"
+      "image_query": "salt lake asphalt road dry palm leaves",
+      "published": true,
+      "published_at": "2026-11-28T14:00:28"
     },
     {
       "day": 7,
