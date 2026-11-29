@@ -110,7 +110,9 @@
         "Kaffeepause"
       ],
       "feeling": "Das schwere, beruhigende Gewicht einer warmen Kalebasse in beiden Händen.",
-      "image_query": "mate gourd hands old archive library"
+      "image_query": "mate gourd hands old archive library",
+      "published": true,
+      "published_at": "2026-11-29T14:02:27"
     }
   ]
 }
