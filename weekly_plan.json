@@ -30,7 +30,9 @@
         "kulinarische Schatzkiste"
       ],
       "feeling": "Den warmen, schweren Dampf eingekochten Weins tief in den Bronchien spüren.",
-      "image_query": "copper pot boiling grape must"
+      "image_query": "copper pot boiling grape must",
+      "published": true,
+      "published_at": "2026-12-01T23:38:25"
     },
     {
       "day": 3,
