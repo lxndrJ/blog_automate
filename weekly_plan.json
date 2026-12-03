@@ -60,7 +60,9 @@
         "fernöstliche Entschleunigung"
       ],
       "feeling": "Das plötzliche, erlösende Zurücklehnen, wenn man begreift, dass Warten die einzige sinnvolle Handlung ist.",
-      "image_query": "traditional urushi lacquer craftsman workshop"
+      "image_query": "traditional urushi lacquer craftsman workshop",
+      "published": true,
+      "published_at": "2026-12-03T04:46:51"
     },
     {
       "day": 5,
