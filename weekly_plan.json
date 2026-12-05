@@ -92,7 +92,9 @@
         "Roadtrip-Feeling"
       ],
       "feeling": "Den trockenen Staub im Rachen und die enorme Weite einer leeren Hochebene vor Augen.",
-      "image_query": "dry gravel mountain pass rocks"
+      "image_query": "dry gravel mountain pass rocks",
+      "published": true,
+      "published_at": "2026-12-05T14:08:29"
     },
     {
       "day": 7,
