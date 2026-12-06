@@ -108,7 +108,9 @@
         "geheime Schatzkammer"
       ],
       "feeling": "Das Freiatmen kühler Außenluft nach Stunden in einem schweren, salzigen Steingewölbe.",
-      "image_query": "cheese aging cellar stone vaults"
+      "image_query": "cheese aging cellar stone vaults",
+      "published": true,
+      "published_at": "2026-12-06T14:17:25"
     }
   ]
 }
