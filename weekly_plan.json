@@ -1,116 +1,104 @@
 {
-  "week": "2026-W49",
-  "generated_at": "2026-11-30T14:49:33",
+  "week": "2026-W50",
+  "generated_at": "2026-12-07T14:34:35",
   "slots": [
     {
       "day": 1,
       "weekday": "Montag",
       "category": "Work-Life Balance",
-      "topic": "Die Daumenprobe an den Handwebstühlen von Kilcar: Eine Pause gegen die Müdigkeit des Garns",
-      "angle": "In den sturmgepeitschten Spätherbstwochen an der Küste von Donegal laufen die Webstühle unter Dauerspannung. Weber Brendan MacSeáin unterbricht seine Arbeit alle drei Meter, um das Wollfett zwischen den Fingerkuppen zu prüfen – nicht aus Pflicht, sondern um die Handmuskeln vor der Verkrampfung zu bewahren. Das Handwerk diktiert hier eine biologische Grenze gegen die Übermüdung.",
-      "hook": "Kalter Wollstaub riecht nach nassem Lammfell und feuchtem Torfrauch, wenn das Holz des Webstuhls endlich ausschwingt.",
+      "topic": "Die Hanfschnur zwischen Daumen und Zeigefinger: Kanazawas Gärtner vor dem ersten Schnee",
+      "angle": "Vor den schweren Schneefällen am Japanischen Meer sichern Gärtner im Kenroku-en jahrhundertealte Kiefernäste mit Seilen ab. Meister Ota arbeitet in einem Rhythmus, der nicht auf Schnelligkeit setzt, sondern auf das wiederholte Kalibrieren der Seilspannung vor jedem Knoten. Eine Betrachtung über Handwerksroutine als mentales Schutzschild gegen Hetze.",
+      "hook": "Der Geruch von feuchtem Reisstroh mischt sich mit dem harzigen Dampf gebrochener Kiefernnadeln.",
       "forbidden": [
-        "irische Gemütlichkeit",
-        "raue Naturidylle"
+        "Zen-Gelassenheit",
+        "fernöstliche Weisheit"
       ],
-      "feeling": "Eine klamme Kühle auf den Handrücken, gefolgt vom tiefen Bedürfnis, die Finger langsam zu strecken.",
-      "image_query": "handloom weaver wool close up",
-      "published": true,
-      "published_at": "2026-11-30T16:43:31"
+      "feeling": "Die beruhigende Schwere einer griffigen Hanfschlinge in der geschlossenen Handfläche spüren.",
+      "image_query": "japanese garden pine tree winter ropes"
     },
     {
       "day": 2,
       "weekday": "Dienstag",
       "category": "Kochen/Essen",
-      "topic": "Das stumme Rühren am Kupferkessel von Signagi: Ninos Badagi vor dem ersten Frost",
-      "angle": "Nach der Weinlese in Kachetien kocht Nino den eingedickten Saft der Rkatsiteli-Traube über offenem Rebenholz ein. Der Schaum muss mit einem Lindenholzlöffel ohne Wellenschlag abgetragen werden, damit das Konzentrat für die Churchkhela-Kerne glatt bleibt. Ein Porträt über die Konzentration, die ein simples Verdampfen erfordert.",
-      "hook": "Dampfender Traubensaft legt sich als klebriger, süßsäuerlicher Film auf die kalten Fingerknöchel.",
+      "topic": "Das Geräusch von Granatapfelkernen auf gebranntem Ton: Zeytoon Parvardeh in Rasht",
+      "angle": "Am Sabzeh Meydan zerkleinert Morteza wilde Granatäpfel und Walnüsse in einer unglasierten Gamaj-Schale zu einer tiefbraunen Paste für marinierte Oliven. Das Gericht gelingt nur, wenn die Hände kühl bleiben und der Reibestein die Walnüsse nicht ölig quetscht, sondern trocken bricht. Ein Blick auf die Geduld hinter der gilakischen Winterküche.",
+      "hook": "Der herbe, fast metallische Saft zerplatzender wilder Granatäpfel spritzt gegen den kalten, unglasierten Rand der Tonschale.",
       "forbidden": [
-        "geheimes Familienrezept",
-        "kulinarische Schatzkiste"
+        "orientalisches Märchen",
+        "Gewürzparadies"
       ],
-      "feeling": "Den warmen, schweren Dampf eingekochten Weins tief in den Bronchien spüren.",
-      "image_query": "copper pot boiling grape must",
-      "published": true,
-      "published_at": "2026-12-01T23:38:25"
+      "feeling": "Das kühle Zusammenziehen der Mundwinkel nach dem ersten Löffel herb-saurer Walnusspaste.",
+      "image_query": "clay bowl crushed walnuts pomegranate seeds"
     },
     {
       "day": 3,
       "weekday": "Mittwoch",
       "category": "Reise",
-      "topic": "Mit der alten Holzfähre durch das Grauwasser von Port Townsend nach Whidbey Island",
-      "angle": "Kein Sommerausflug, sondern die Pendlerroute im spätherbstlichen Salzwassergischt des Puget Sound. Die Holzdecks vibrieren im Takt des Schiffsdiesels, während Austernfischer und Werftarbeiter wortlos die Überfahrt nutzen, um in den Nebelbänken zu verschwinden. Eine Betrachtung über das Unterwegssein ohne Aussicht.",
-      "hook": "Nasses Zedernholz und faulender Seetang mischen sich mit dem metallischen Geschmack von Dieselabgasen im dichten Morgennebel.",
+      "topic": "Rußige Buchrücken unter der Petroleumlampe: Die Werkstatt von Meister Taha in Kairo",
+      "angle": "Im Gassengewirr von Darb al-Ahmar glättet ein Papierrestaurator brüchige Dokumente aus mamlukischer Zeit mit selbstgekochtem Weizenstärkekleister. Während der Dezemberwind durch die Holzgitter weht, zeigt Tahas Umgang mit zerrissenen Rändern, wie Widerstandskraft gegen den Verfall im Kleinsten organisiert wird.",
+      "hook": "Getrockneter Weizenkleister riecht nach altem Brot und feuchtem Staub, bevor das schwere Glätteisen auf das Papier sinkt.",
       "forbidden": [
-        "malerische Küstenlandschaft",
-        "Pazifik-Abenteuer"
+        "Tausendundeine Nacht",
+        "Stadt der Kontraste"
       ],
-      "feeling": "Den salzigen, feinen Sprühnebel auf den Wangen und das tiefe Brummen eines Schiffsrumpfs in den Knochen tragen.",
-      "image_query": "wooden ferry boat foggy water"
+      "feeling": "Den samtigen, spröden Widerstand jahrhundertealten Büttenpapiers unter den Kuppen der Finger tasten.",
+      "image_query": "antique book restoration paper workshop"
     },
     {
       "day": 4,
       "weekday": "Donnerstag",
       "category": "Work-Life Balance",
-      "topic": "Das Warten auf den Lack in Wonju: Meister Parks erzwungene Stille im Trockenschrank",
-      "angle": "Asiatischer Urushi-Baumsaft trocknet nicht durch Wärme, sondern bindet nur bei extremer Luftfeuchtigkeit ab. Lackmeister Park schließt die schwere Holzkammer und verbietet sich jede weitere Arbeit, bis die Feuchte im Raum das Holz versiegelt hat. Eine gelebte Unterbrechung, die dem Werkstoff das Tempo überlässt und dem Meister eine Pause aufzwingt.",
-      "hook": "Der beißende, bittere Geruch von rohem Baumsaft sticht in der Nase, bevor der schwere Riegel vor die Schranktür fällt.",
+      "topic": "Der Griffwechsel am Falzbein: Buchbinderin Claires Vierzig-Seiten-Takt in Lyon",
+      "angle": "In der Rue Sainte-Hélène bricht Buchbinderin Claire hunderte Druckbogen am Tag von Hand. Um Sehnenscheidenentzündungen zu verhindern, unterbricht sie die Bewegung nach exakt einer Lage, legt das polierte Rinderknochen-Falzbein ab und streckt die Finger flach auf das Eichenholz.",
+      "hook": "Das trockene Knacken von dichtem Büttenpapier unter der geschliffenen Knochenkante hallt im kühlen Werkraum wider.",
       "forbidden": [
-        "zen-buddhistische Gelassenheit",
-        "fernöstliche Entschleunigung"
+        "Slow Living",
+        "digitale Auszeit"
       ],
-      "feeling": "Das plötzliche, erlösende Zurücklehnen, wenn man begreift, dass Warten die einzige sinnvolle Handlung ist.",
-      "image_query": "traditional urushi lacquer craftsman workshop",
-      "published": true,
-      "published_at": "2026-12-03T04:46:51"
+      "feeling": "Das sofortige Nachlassen der Spannung in den Sehnen des Unterarms spüren.",
+      "image_query": "bookbinding bone folder paper folding"
     },
     {
       "day": 5,
       "weekday": "Freitag",
       "category": "Kochen/Essen",
-      "topic": "Das Zerreiben des wilden Fenchels für die Pasta con le sarde in Ballarò",
-      "angle": "Im Spätherbst schneidet Signora Rosa das Fenchelkraut aus den Hängen über Palermo und verarbeitet es sofort mit den letzten Sardinen der Herbstflotte. Die Textur der Sauce entscheidet sich in der Reibung zwischen Marmormörser und Felsensalz, lange bevor die Pfanne das Olivenöl berührt. Nicht das Rezept zählt, sondern der Druck des Stößels.",
-      "hook": "Zwischen den Fingerkuppen verrieben, explodieren die getrockneten Fenchelsamen in einer scharfen, harzigen Kühle auf der Haut.",
+      "topic": "Ein stumpfes Messer für die schwarze Muschel: Don Teodoros Schale in Surquillo",
+      "angle": "Im feuchten Frühsommer von Lima öffnet Teodoro am Stand des Mercado Surquillo Conchas Negras aus den Mangroven von Tumbes. Die Kunst liegt darin, das tiefschwarze Innenwasser vollständig im Napf aufzufangen, bevor Limettensaft und Rocoto-Chili das Muschelfleisch innerhalb weniger Sekunden garen.",
+      "hook": "Ein eisiger, tintenschwarzer Tropfen Meerwasser trifft auf die Zunge, gefolgt von der beißenden Frische aufgeschnittener Limetten.",
       "forbidden": [
-        "mediterrane Lebensfreude",
-        "Dolce Vita"
+        "Foodie-Himmel",
+        "Geschmacksexplosion"
       ],
-      "feeling": "Eine raue Körnung unter den Fingerspitzen und der Duft von gerösteten Pinienkernen im Raum.",
-      "image_query": "crushing wild fennel seeds mortar",
-      "published": true,
-      "published_at": "2026-12-04T05:50:41"
+      "feeling": "Den salzigen, mineralischen Schock eiskalten Pazifikwassers tief im Rachen schmecken.",
+      "image_query": "fresh black clams ceviche preparation"
     },
     {
       "day": 6,
       "weekday": "Samstag",
       "category": "Reise",
-      "topic": "Über die roten Sandsteinstufen des Swartberg-Passes: Die ungepflasterte Trasse von Thomas Bain",
-      "angle": "Im südafrikanischen Spätfrühling peitscht der Wüstenwind aus der Großen Karoo über die von Hand gebauten Trockensteinmauern der Passstraße. Wir folgen dem Schotterweg zu Fuß auf den letzten Kilometern vor dem Grat, wo nur noch Eidechsen und das Rascheln verdorrter Proteabüsche die Stille brechen. Eine Reise in die Geometrie von Handarbeit und Fels.",
-      "hook": "Trockener roter Sand knirscht zwischen den Schneidezähnen, während der Fallwind heiß wie aus einer Ofentür über den Felsgrat bricht.",
+      "topic": "Bitterer Rauch über feuchtem Kopfsteinpflaster: Die Kräuteröfen der Xichang Street in Taipeh",
+      "angle": "Im klammen Winterregen von Wanhua stehen gusseiserne Kessel vor den Läden der Kräutergasse, in denen Angelikawurzeln und Bitterrinde über Stunden auskochen. Anwohner holen sich Sud in Thermoskannen gegen die Feuchtigkeit in den Knochen, während der Rauch tief zwischen den Markisen hängt.",
+      "hook": "Schwefeliger Dampf von kochender Angelikawurzel schlägt schwer und warm gegen die nasskalten Wangen.",
       "forbidden": [
-        "spektakuläre Aussichten",
-        "Roadtrip-Feeling"
+        "fernöstliche Magie",
+        "Asien hautnah"
       ],
-      "feeling": "Den trockenen Staub im Rachen und die enorme Weite einer leeren Hochebene vor Augen.",
-      "image_query": "dry gravel mountain pass rocks",
-      "published": true,
-      "published_at": "2026-12-05T14:08:29"
+      "feeling": "Die klamme Winterkälte auf der Stirn spüren, während heißer Kräuterdampf die Lungen weitet.",
+      "image_query": "traditional herbal apothecary steam street"
     },
     {
       "day": 7,
       "weekday": "Sonntag",
-      "category": "Work-Life Balance",
-      "topic": "Der Klang der Rinde im Fort des Rousses: Julien Piguets Gehörpause im Reifekeller",
-      "angle": "In den unterirdischen Gewölben des Jura lagern Tausende Comté-Räder bei klammer Kälte. Reifemeister Julien klopft die Laibe mit einem Messinghammer ab, um Hohlräume zu hören; nach genau vierzig Laiben verlässt er das Gewölbe, um seine Ohren im Wind über der Festungsmauer zu neutralisieren. Die Pause dient nicht der Erholung, sondern der Rettung des Gehörsinns vor der Hall-Ermüdung.",
-      "hook": "Kalter Ammoniakdampf beißt in den Augenwinkeln, sobald das schwere Eisenband der Festungstür ins Schloss schnappt.",
+      "category": "Reise",
+      "topic": "Zinkblech gegen die Schneewehe: Der Pfad hinter der Blauen Kirche von Seyðisfjörður",
+      "angle": "Im Dezember erreicht kein direkter Sonnenstrahl den Grund des ostisländischen Fjords. Entlang der stählernen Lawinenfangwände am Berghang überprüft Wegewart Einar die Verwehungen und zeigt, wie eine isolierte Gemeinschaft ihre Tage nach Windrichtung und Schneedichte statt nach Helligkeit strukturiert.",
+      "hook": "Das harte Klatschen von angefrorenem Firn gegen geriffeltes Zinkblech unterbricht die lautlose Schwere des Tals.",
       "forbidden": [
-        "Käseparadies",
-        "geheime Schatzkammer"
+        "magische Polarnacht",
+        "Winterwunderland"
       ],
-      "feeling": "Das Freiatmen kühler Außenluft nach Stunden in einem schweren, salzigen Steingewölbe.",
-      "image_query": "cheese aging cellar stone vaults",
-      "published": true,
-      "published_at": "2026-12-06T14:17:25"
+      "feeling": "Den dumpfen, sicheren Stand fester Sohlen auf vereistem Geröll unter einer drückenden Wolkendecke.",
+      "image_query": "iceland fjord wooden church winter snow"
     }
   ]
 }
