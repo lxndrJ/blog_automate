@@ -46,7 +46,9 @@
         "Stadt der Kontraste"
       ],
       "feeling": "Den samtigen, spröden Widerstand jahrhundertealten Büttenpapiers unter den Kuppen der Finger tasten.",
-      "image_query": "antique book restoration paper workshop"
+      "image_query": "antique book restoration paper workshop",
+      "published": true,
+      "published_at": "2026-12-09T18:46:25"
     },
     {
       "day": 4,
