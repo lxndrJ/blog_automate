@@ -62,7 +62,9 @@
         "digitale Auszeit"
       ],
       "feeling": "Das sofortige Nachlassen der Spannung in den Sehnen des Unterarms spüren.",
-      "image_query": "bookbinding bone folder paper folding"
+      "image_query": "bookbinding bone folder paper folding",
+      "published": true,
+      "published_at": "2026-12-10T20:43:41"
     },
     {
       "day": 5,
