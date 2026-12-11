@@ -78,7 +78,9 @@
         "Geschmacksexplosion"
       ],
       "feeling": "Den salzigen, mineralischen Schock eiskalten Pazifikwassers tief im Rachen schmecken.",
-      "image_query": "fresh black clams ceviche preparation"
+      "image_query": "fresh black clams ceviche preparation",
+      "published": true,
+      "published_at": "2026-12-11T21:50:51"
     },
     {
       "day": 6,
