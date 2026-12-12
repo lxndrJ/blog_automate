@@ -94,7 +94,9 @@
         "Asien hautnah"
       ],
       "feeling": "Die klamme Winterkälte auf der Stirn spüren, während heißer Kräuterdampf die Lungen weitet.",
-      "image_query": "traditional herbal apothecary steam street"
+      "image_query": "traditional herbal apothecary steam street",
+      "published": true,
+      "published_at": "2026-12-12T20:32:22"
     },
     {
       "day": 7,
