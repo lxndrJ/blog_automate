@@ -110,7 +110,9 @@
         "Winterwunderland"
       ],
       "feeling": "Den dumpfen, sicheren Stand fester Sohlen auf vereistem Geröll unter einer drückenden Wolkendecke.",
-      "image_query": "iceland fjord wooden church winter snow"
+      "image_query": "iceland fjord wooden church winter snow",
+      "published": true,
+      "published_at": "2026-12-13T19:49:10"
     }
   ]
 }
