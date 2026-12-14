@@ -16,6 +16,13 @@ TOPIC_MODEL    = os.getenv("BLOG_TOPIC_MODEL",    "claude-haiku-4-5")
 TEMPERATURE    = float(os.getenv("BLOG_TEMPERATURE", "0.85"))
 MAX_TOKENS     = int(os.getenv("BLOG_MAX_TOKENS", "4096"))
 
+# --- Qualitäts-Gate (harte Blockade vor dem Veröffentlichen) -----------------
+# LENGTH_HINT verlangt 450–1100 Wörter; das Gate liegt bewusst darunter und
+# fängt nur Ausreißer ab (leere/kurze Bodies, z. B. wenn ein Provider leer
+# antwortet). Dazu: mind. 1 belegte Quelle, sonst wird nicht veröffentlicht.
+MIN_PUBLISH_WORDS  = int(os.getenv("BLOG_MIN_PUBLISH_WORDS", "350"))
+MIN_PUBLISH_SOURCES = int(os.getenv("BLOG_MIN_PUBLISH_SOURCES", "1"))
+
 # --- Kategorien ---------------------------------------------------------------
 # Drei feste Kategorien, die täglich abgedeckt werden.
 # Jede mit eigener Beschreibung, Voice-Hint und Beispielen (nur Inspiration).

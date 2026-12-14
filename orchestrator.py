@@ -21,6 +21,7 @@ import titles
 import router
 import topic_generator
 from agents import researcher, drafter, editor
+from config import MIN_PUBLISH_WORDS, MIN_PUBLISH_SOURCES
 
 BOT_NAME  = os.getenv("BLOG_BOT_NAME",  "lxndrJ[bot]")
 BOT_EMAIL = os.getenv("BLOG_BOT_EMAIL", "actions@github.com")
@@ -51,6 +52,22 @@ def _title_from(markdown: str) -> str | None:
         if line.startswith("# "):
             return line[2:].strip()
     return None
+
+
+def _editor_fell_back(notes: list[str]) -> bool:
+    """True, wenn der Editor das erwartete Format nicht lieferte (Fallback)."""
+    return any(n.startswith("Editor:") for n in notes)
+
+
+def _quality_problems(final: str, sources: list[str]) -> list[str]:
+    """Qualitäts-Gate: Liste der Blockade-Gründe (leer = Post ist okay)."""
+    problems = []
+    words = len(final.split())
+    if words < MIN_PUBLISH_WORDS:
+        problems.append(f"nur {words} Wörter (Minimum: {MIN_PUBLISH_WORDS})")
+    if len(sources) < MIN_PUBLISH_SOURCES:
+        problems.append(f"nur {len(sources)} Quellen (Minimum: {MIN_PUBLISH_SOURCES})")
+    return problems
 
 
 # ── Publish + Archive ──────────────────────────────────────────────────────
@@ -145,21 +162,57 @@ def _generate_single(topic: str, context: str, category: str, image: str | None,
             print(" -", s)
         return 0
 
+    # Gate (Teil 1): ohne Quellen gar nicht erst Text generieren (spart LLM-Calls)
+    if len(res["sources"]) < MIN_PUBLISH_SOURCES:
+        print(f"❌ QUALITÄTS-GATE: {len(res['sources'])} Quellen "
+              f"(Minimum: {MIN_PUBLISH_SOURCES}) – Post wird nicht veröffentlicht.",
+              file=sys.stderr)
+        log_run({
+            "topic": topic, "category": category,
+            "status": "quality_gate_failed",
+            "problems": [f"sources={len(res['sources'])}"],
+            "sources": res["sources"], "words": 0,
+        })
+        return 2
+
     # 2) Entwurf (mit letzten 50 Titeln als Kontext → vermeidet Duplikate)
     print("[2/3] Entwurf läuft …")
     recent_titles = titles.all_titles()[-50:]
     draft = drafter.run(topic, context, res["research"], res["sources"], recent_titles)
     print(f"      → {len(draft.split())} Wörter\n")
 
-    # 3) Lektorat
+    # 3) Lektorat (ein Retry, falls das erwartete Format nicht kam)
     print("[3/3] Lektorat läuft …")
     final, notes = editor.run(draft, res["research"], res["sources"])
+    if _editor_fell_back(notes):
+        print("      ⚠ Editor-Fallback erkannt – ein Retry …")
+        retry_final, retry_notes = editor.run(draft, res["research"], res["sources"])
+        if not _editor_fell_back(retry_notes):
+            final, notes = retry_final, retry_notes
+        else:
+            notes = retry_notes
     for n in notes:
         print("      •", n)
 
     # Arbeitstitel aus dem ersten Markdown-Heading, sonst Kurztitel
     title = _title_from(final) or topic
     print(f"\n## Titel: {title}\n")
+
+    # ── Qualitäts-Gate (Teil 2, harte Blockade vor dem Speichern) ──
+    problems = _quality_problems(final, res["sources"])
+    if problems:
+        print(f"❌ QUALITÄTS-GATE: Post abgelehnt – {'; '.join(problems)}.",
+              file=sys.stderr)
+        print("   Nichts veröffentlicht; Pipeline-Lauf gilt als Fehlschlag.",
+              file=sys.stderr)
+        log_run({
+            "topic": topic, "category": category, "title": title,
+            "status": "quality_gate_failed",
+            "problems": problems,
+            "sources": res["sources"], "words": len(final.split()),
+            "editor_notes": notes,
+        })
+        return 2
 
     # ── Titel-Duplikat-Check (HARTE Blockade) ──
     if titles.is_duplicate(title):

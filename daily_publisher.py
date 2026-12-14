@@ -29,6 +29,12 @@ def load_plan() -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def current_week_label() -> str:
+    """Aktuelle ISO-Woche im Format des Planners (z. B. '2026-W51')."""
+    iso = datetime.now().isocalendar()
+    return f"{iso[0]}-W{iso[1]:02d}"
+
+
 def today_slot(plan: dict, day_override: int | None = None) -> dict:
     """Gibt den Slot für den Wochentag zurück (1=Mo … 7=So)."""
     day = day_override or datetime.now().isoweekday()
@@ -80,6 +86,20 @@ def main() -> int:
         plan = load_plan()
     except FileNotFoundError as e:
         print(str(e), file=sys.stderr)
+        return 2
+
+    # ── Frische-Check (HART): veralteter Plan = lauter Fehlschlag ────────
+    # Ein Plan aus einer früheren Woche hat nur noch bereits veröffentlichte
+    # Slots → der Lauf würde still mit Exit 0 enden und der Blog unbemerkt
+    # stehen. Cron-Läufe müssen hier sichtbar rot werden.
+    expected_week = current_week_label()
+    plan_week = plan.get("week", "?")
+    if plan_week != expected_week:
+        print(f"FEHLER: Wochenplan ist veraltet: {plan_week} "
+              f"(erwartet {expected_week}, generiert {plan.get('generated_at', '?')}).",
+              file=sys.stderr)
+        print("→ weekly_plan.yml lief nicht/fehlgeschlagen? "
+              "Manuell: `python weekly_planner.py`", file=sys.stderr)
         return 2
 
     # Slot finden
@@ -140,12 +160,14 @@ def main() -> int:
         print(f"  Bild-Query:  {image_query}")
     print()
 
-    # Bereits veröffentlicht?
+    # Bereits veröffentlicht? → LAUT fehlschlagen (rc=1), damit Cron-Läufe
+    # nicht still grün bleiben. --force publiziert trotzdem.
     if _is_published(slot) and not args.force:
-        print(f"⚠ Slot {weekday} ist bereits als veröffentlicht markiert "
-              f"({slot.get('published_at', '?')}).")
-        print("  → --force nutzen, um trotzdem zu veröffentlichen.")
-        return 0
+        print(f"❌ Slot {weekday} ist bereits als veröffentlicht markiert "
+              f"({slot.get('published_at', '?')}).", file=sys.stderr)
+        print("  → Nichts zu tun. --force nutzen, um trotzdem zu veröffentlichen.",
+              file=sys.stderr)
+        return 1
 
     if args.dry_run:
         print("=== DRY RUN – kein Post generiert ===")
@@ -159,7 +181,7 @@ def main() -> int:
     class _Args:
         dry_run = False
         keep = False
-        force = False
+        force = args.force  # --force an Titel-Dedup im Orchestrator durchreichen
         site_repo = args.site_repo
         image = None
 

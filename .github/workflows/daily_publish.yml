@@ -19,6 +19,13 @@ on:
         required: false
         default: "false"
 
+# Serialisiert alle Publish-/Plan-Läufe: Cron + manueller Dispatch dürfen nicht
+# parallel in dieselben State-Files (titles.json, weekly_plan.json) und das
+# Site-Repo schreiben (Push-Races, umgangene Titel-Dedup).
+concurrency:
+  group: blog-pipeline
+  cancel-in-progress: false
+
 jobs:
   publish:
     runs-on: ubuntu-latest
@@ -56,17 +63,14 @@ jobs:
           pip install -r requirements.txt
 
       - name: Check weekly plan exists
-        id: check_plan
         run: |
           if [ ! -f "weekly_plan.json" ]; then
-            echo "❌ weekly_plan.json nicht gefunden – kein Plan für diese Woche."
-            echo "has_plan=false" >> $GITHUB_OUTPUT
-            exit 0
+            echo "❌ weekly_plan.json fehlt – weekly_plan.yml lief nicht oder ist fehlgeschlagen."
+            exit 1
           fi
-          echo "has_plan=true" >> $GITHUB_OUTPUT
+          # Frische (Woche) prüft daily_publisher.py selbst – veralteter Plan = rc 2.
 
       - name: Publish daily slot
-        if: steps.check_plan.outputs.has_plan == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -101,7 +105,7 @@ jobs:
           python daily_publisher.py $ARGS
 
       - name: Push site repo (if published)
-        if: steps.check_plan.outputs.has_plan == 'true' && github.event.inputs.dry_run != 'true'
+        if: github.event.inputs.dry_run != 'true'
         env:
           GH_TOKEN: ${{ secrets.BLOG_SYNC_TOKEN }}
         run: |
@@ -119,7 +123,7 @@ jobs:
           fi
 
       - name: Push pipeline repo (archive + log)
-        if: steps.check_plan.outputs.has_plan == 'true' && github.event.inputs.dry_run != 'true'
+        if: github.event.inputs.dry_run != 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |

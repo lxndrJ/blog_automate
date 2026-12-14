@@ -11,6 +11,12 @@ on:
         required: false
         default: "false"
 
+# Siehe daily_publish.yml: alle Publish-/Plan-Läufe serialisieren
+# (weekly_plan.json darf nicht gleichzeitig mit einem Publish-Lauf geschrieben werden).
+concurrency:
+  group: blog-pipeline
+  cancel-in-progress: false
+
 jobs:
   plan:
     runs-on: ubuntu-latest

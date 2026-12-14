@@ -32,6 +32,11 @@ on:
         default: "false"
         type: boolean
 
+# Siehe daily_publish.yml: alle Publish-/Plan-Läufe serialisieren.
+concurrency:
+  group: blog-pipeline
+  cancel-in-progress: false
+
 jobs:
   create_post:
     runs-on: ubuntu-latest
@@ -42,6 +47,13 @@ jobs:
       BLOG_SITE_REPO: ${{ github.workspace }}/site
       BLOG_BOT_NAME: "lxndrJ[bot]"
       BLOG_BOT_EMAIL: "actions@github.com"
+      # Dispatch-Inputs ausschließlich über env: in die Shell reichen.
+      # Niemals ${{ github.event.* }} direkt in run: interpolieren (Injection!).
+      INPUT_TOPIC: ${{ github.event.inputs.topic }}
+      INPUT_CATEGORY: ${{ github.event.inputs.category }}
+      INPUT_CONTEXT: ${{ github.event.inputs.context }}
+      INPUT_DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+      INPUT_FORCE: ${{ github.event.inputs.force || 'false' }}
 
     steps:
       - name: Checkout pipeline repository
@@ -85,19 +97,19 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: |
           ARGS=()
-          if [ -n "${{ github.event.inputs.topic }}" ]; then
-            ARGS+=("--topic" "${{ github.event.inputs.topic }}")
+          if [ -n "$INPUT_TOPIC" ]; then
+            ARGS+=("--topic" "$INPUT_TOPIC")
           fi
-          if [ -n "${{ github.event.inputs.category }}" ]; then
-            ARGS+=("--category" "${{ github.event.inputs.category }}")
+          if [ -n "$INPUT_CATEGORY" ]; then
+            ARGS+=("--category" "$INPUT_CATEGORY")
           fi
-          if [ -n "${{ github.event.inputs.context }}" ]; then
-            ARGS+=("--context" "${{ github.event.inputs.context }}")
+          if [ -n "$INPUT_CONTEXT" ]; then
+            ARGS+=("--context" "$INPUT_CONTEXT")
           fi
-          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+          if [ "$INPUT_DRY_RUN" = "true" ]; then
             ARGS+=("--dry-run")
           fi
-          if [ "${{ github.event.inputs.force }}" = "true" ]; then
+          if [ "$INPUT_FORCE" = "true" ]; then
             ARGS+=("--force")
           fi
           ARGS+=("--site-repo" "$BLOG_SITE_REPO")
@@ -117,7 +129,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "🔄 Site-Repo ohne Änderungen"
           else
-            git commit -m "Blog: ${{ github.event.inputs.topic }} (Manuell)"
+            git commit -m "Blog: $INPUT_TOPIC (Manuell)"
             git pull --rebase origin main
             git push origin main
             echo "✅ Post auf blog.pandango.de veröffentlicht"
@@ -134,7 +146,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "🔄 Pipeline-Repo ohne Änderungen"
           else
-            git commit -m "Manual post: ${{ github.event.inputs.topic }} (Manuell erstellt)"
+            git commit -m "Manual post: $INPUT_TOPIC (Manuell erstellt)"
             git pull --rebase origin main
             git push origin main
             echo "✅ Pipeline-Repo aktualisiert"
@@ -145,9 +157,9 @@ jobs:
         run: |
           echo "## 📝 Manual Post" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
-          echo "**Thema:** ${{ github.event.inputs.topic }}" >> $GITHUB_STEP_SUMMARY
-          echo "**Kategorie:** ${{ github.event.inputs.category }}" >> $GITHUB_STEP_SUMMARY
-          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+          echo "**Thema:** $INPUT_TOPIC" >> $GITHUB_STEP_SUMMARY
+          echo "**Kategorie:** $INPUT_CATEGORY" >> $GITHUB_STEP_SUMMARY
+          if [ "$INPUT_DRY_RUN" = "true" ]; then
             echo "**Modus:** Dry Run (nur Recherche)" >> $GITHUB_STEP_SUMMARY
           else
             echo "**Modus:** Veröffentlicht" >> $GITHUB_STEP_SUMMARY

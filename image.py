@@ -315,8 +315,9 @@ def pick_image(topic: str, orientation: str = "landscape") -> dict:
 
 
 if __name__ == "__main__":
-    print("UNSPLASH_ACCESS_KEY:", UNSPLASH_KEY or "(nicht gesetzt)")
-    print("PEXELS_API_KEY:    ", PEXELS_KEY or "(nicht gesetzt)")
+    # Nur Status ausgeben, niemals den Key-Wert selbst (Secret-Leak in Logs).
+    print("UNSPLASH_ACCESS_KEY:", "gesetzt" if UNSPLASH_KEY else "(nicht gesetzt)")
+    print("PEXELS_API_KEY:    ", "gesetzt" if PEXELS_KEY else "(nicht gesetzt)")
     for topic in ["Markttag in Thessaloniki", "Was Valletta nachts wirklich ist", "Cacco Rom"]:
         print(f"\n[{topic}]")
         r = pick_image(topic)
