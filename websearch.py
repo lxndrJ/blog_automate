@@ -21,12 +21,10 @@ import re
 import html as _html
 import logging
 from urllib.parse import unquote, urlparse, parse_qs, quote
-import re
-import html as _html
-import logging
-from urllib.parse import unquote, urlparse, parse_qs
 
 import requests
+
+from retry import request_with_retry
 
 logger = logging.getLogger(__name__)
 
@@ -79,11 +77,13 @@ def _search_google_cse(query: str, max_results: int) -> list[dict]:
     cx = os.getenv("GOOGLE_CSE_CX", "").strip()
     if not key or not cx:
         return []
-    resp = requests.get(
+    resp = request_with_retry(
+        "GET",
         "https://www.googleapis.com/customsearch/v1",
         params={"key": key, "cx": cx, "q": query,
                 "num": min(max_results, 10)},
         headers=_HEADERS, timeout=15,
+        label="Google CSE",
     )
     if resp.status_code != 200:
         logger.warning("Google CSE failed (HTTP %d): %s", resp.status_code, resp.text[:200])
@@ -101,11 +101,13 @@ def _search_brave(query: str, max_results: int) -> list[dict]:
     key = os.getenv("BRAVE_API_KEY", "").strip()
     if not key:
         return []
-    resp = requests.get(
+    resp = request_with_retry(
+        "GET",
         "https://api.search.brave.com/res/v1/web/search",
         params={"q": query, "count": max_results},
         headers={**_HEADERS, "X-Subscription-Token": key},
         timeout=15,
+        label="Brave Search",
     )
     if resp.status_code != 200:
         logger.warning("Brave failed (HTTP %d): %s", resp.status_code, resp.text[:200])
@@ -157,12 +159,15 @@ def _search_wikipedia(query: str, max_results: int) -> list[dict]:
     results: list[dict] = []
     for lang in ("de", "en"):
         try:
-            resp = requests.get(
+            resp = request_with_retry(
+                "GET",
                 f"https://{lang}.wikipedia.org/w/api.php",
                 params={"action": "query", "list": "search",
                         "srsearch": query, "srlimit": max_results,
                         "srprop": "snippet", "format": "json"},
                 headers=_HEADERS, timeout=15,
+                attempts=2,
+                label=f"Wikipedia {lang}",
             )
             if resp.status_code != 200:
                 continue
@@ -215,7 +220,12 @@ def search(query: str, max_results: int = 8) -> list[dict]:
 def fetch_page_text(url: str, max_chars: int = 2500) -> str:
     """Seite laden und auf Rohtext reduzieren (nur sichtbarer Inhalt)."""
     try:
-        resp = requests.get(url, headers=_HEADERS, timeout=15)
+        # Best-Effort-Abruf: nur 2 Versuche, damit eine zickige Seite den
+        # Research nicht unnötig verzögert (Seitentext ist optional).
+        resp = request_with_retry(
+            "GET", url, headers=_HEADERS, timeout=15,
+            attempts=2, label="fetch_page_text",
+        )
         resp.raise_for_status()
         page = resp.text
     except requests.RequestException as e:

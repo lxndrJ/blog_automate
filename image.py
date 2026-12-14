@@ -141,6 +141,35 @@ def _en_query(topic: str) -> str:
     return en.strip()
 
 
+# Exakte Allowlist freier Lizenzen (Normalform: klein, "-" → " ").
+# KEIN Substring-Match: "CC BY-NC 4.0" enthält "cc by" – NC (nicht-kommerziell)
+# und ND (keine Bearbeitungen) sind NICHT frei und müssen ausgeschlossen bleiben.
+_ALLOWED_LICENSE_PREFIXES = ("cc by", "cc0", "public domain", "pd")
+_FORBIDDEN_LICENSE_TOKENS = frozenset({"nc", "nd"})
+
+
+def _license_ok(lic: str) -> bool:
+    """True nur für eindeutig freie Lizenzen (CC BY, CC BY-SA, CC0, Public Domain).
+
+    Beispiele (LicenseShortName von Wikimedia Commons):
+      "CC BY 4.0"        → True
+      "CC BY-SA 4.0"     → True
+      "CC0 1.0"          → True
+      "Public Domain"    → True
+      "CC BY-NC 4.0"     → False (nicht-kommerziell)
+      "CC BY-ND 2.0"     → False (keine Bearbeitungen)
+      "CC BY-NC-SA 4.0"  → False
+      "GFDL" / ""        → False
+    """
+    norm = (lic or "").lower().replace("-", " ").strip()
+    if not norm:
+        return False
+    if not any(norm.startswith(p) for p in _ALLOWED_LICENSE_PREFIXES):
+        return False
+    tokens = norm.split()
+    return not any(t in _FORBIDDEN_LICENSE_TOKENS for t in tokens)
+
+
 def commons_pick(topic: str) -> Optional[dict]:
     """Wikimedia Commons: reale Fotos, nur mit nutzbarer CC-Lizenz.
 
@@ -175,9 +204,8 @@ def commons_pick(topic: str) -> Optional[dict]:
         # Lizenz aus den Metadaten (LicenseShortName, z. B. "CC BY-SA 4.0")
         ext = ii.get("extmetadata") or {}
         lic = (ext.get("LicenseShortName") or {}).get("value", "") or ""
-        lic_norm = lic.lower().replace(" ", "")
-        # Nur CC-BY/CC0/Public-Domain – sonst nichts
-        if not any(tok in lic_norm for tok in ("ccby", "cc0", "publicdomain", "pd")):
+        # Nur CC-BY(-SA)/CC0/Public-Domain – NC/ND und Unklares fallen raus
+        if not _license_ok(lic):
             continue
         # Breite/Höhe aus Metadaten (gute Bilder, keine Icons)
         width = int((ext.get("Width") or {}).get("value", 0) or 0)

@@ -32,7 +32,9 @@ class AnthropicProvider(BaseProvider):
              web_search: bool = False) -> tuple[str, list[str]]:
         import anthropic
 
-        client = anthropic.Anthropic(api_key=_api_key())
+        # SDK-Retry für 429/5xx/Connection-Errors explizit setzen
+        # (Default wäre 2; wir wollen 3 Versuche wie die REST-Provider).
+        client = anthropic.Anthropic(api_key=_api_key(), max_retries=3)
 
         kwargs: dict = {}
         if system:

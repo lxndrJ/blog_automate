@@ -73,7 +73,8 @@ to Wikipedia. If CI research looks thin, that is why.
 
 `weekly_plan.json` (7-day plan), `titles.json`, `run_log.jsonl` (append-only),
 `history.json`, and `archive/` (published posts). `.env` is gitignored and is
-loaded by `image.py` (`load_dotenv()` from CWD). Post timestamps are the real
+loaded at import by `config.py` (`load_dotenv()` from CWD; `image.py` repeats
+it for standalone runs). Post timestamps are the real
 generation time in `Europe/Berlin` (not a fixed clock time).
 
 ## CI (`.github/workflows/`)

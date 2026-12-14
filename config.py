@@ -1,6 +1,15 @@
 # config.py – zentrale Konfiguration der neuen Blog-Pipeline
 import os
 
+# .env früh laden – VOR allen os.getenv-Aufrufen dieses Moduls. config.py wird
+# von jedem Einstiegspunkt importiert, daher greifen lokale .env-Setups jetzt
+# schon beim Provider-Check (vorher lud erst image.py die .env – zu spät, rc=2).
+try:
+    from dotenv import load_dotenv
+    load_dotenv()  # .env aus dem Working Directory
+except ImportError:
+    pass
+
 # --- Modelle (per Env überschreibbar) -------------------------------------
 # Standard: Claude Haiku 4.5. llm_client.py ist eine dünne Fassade über
 # providers/ (gemini, anthropic, mistral, ollama) + router.py. Claude-Modellnamen

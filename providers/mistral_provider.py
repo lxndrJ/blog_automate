@@ -17,7 +17,7 @@ import re
 import json
 import logging
 
-import requests
+from retry import request_with_retry
 
 from .base import BaseProvider
 
@@ -150,11 +150,13 @@ class MistralProvider(BaseProvider):
         if temperature is not None:
             body["temperature"] = temperature
 
-        resp = requests.post(
+        resp = request_with_retry(
+            "POST",
             f"{_BASE_URL}/chat/completions",
             headers=_headers(),
             json=body,
             timeout=120,
+            label="Mistral chat/completions",
         )
         resp.raise_for_status()
         data = resp.json()
@@ -211,11 +213,13 @@ class MistralProvider(BaseProvider):
         if system:
             body["instructions"] = system
 
-        resp = requests.post(
+        resp = request_with_retry(
+            "POST",
             f"{_BASE_URL}/conversations",
             headers=_headers(),
             json=body,
             timeout=120,
+            label="Mistral conversations",
         )
 
         if resp.status_code != 200:

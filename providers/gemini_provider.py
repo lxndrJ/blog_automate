@@ -15,7 +15,7 @@
 import os
 import logging
 
-import requests
+from retry import request_with_retry
 
 from .base import BaseProvider
 
@@ -116,11 +116,13 @@ class GeminiProvider(BaseProvider):
         if web_search:
             body["tools"] = [{"google_search": {}}]
 
-        resp = requests.post(
+        resp = request_with_retry(
+            "POST",
             f"{_BASE_URL}/models/{resolved_model}:generateContent",
             headers={"x-goog-api-key": _api_key()},
             json=body,
             timeout=120,
+            label="Gemini generateContent",
         )
         if resp.status_code in (400, 404) and web_search:
             # Nicht jedes Modell unterstützt serverseitige Suche
@@ -131,11 +133,13 @@ class GeminiProvider(BaseProvider):
                 resolved_model, resp.status_code, resp.text[:200],
             )
             body.pop("tools", None)
-            resp = requests.post(
+            resp = request_with_retry(
+                "POST",
                 f"{_BASE_URL}/models/{resolved_model}:generateContent",
                 headers={"x-goog-api-key": _api_key()},
                 json=body,
                 timeout=120,
+                label="Gemini generateContent (ohne Suche)",
             )
         if resp.status_code != 200:
             raise RuntimeError(
