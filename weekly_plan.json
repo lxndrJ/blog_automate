@@ -1,118 +1,104 @@
 {
-  "week": "2026-W50",
-  "generated_at": "2026-12-07T14:34:35",
+  "week": "2026-W51",
+  "generated_at": "2026-12-14T16:38:31",
   "slots": [
     {
       "day": 1,
       "weekday": "Montag",
       "category": "Work-Life Balance",
-      "topic": "Die Hanfschnur zwischen Daumen und Zeigefinger: Kanazawas Gärtner vor dem ersten Schnee",
-      "angle": "Vor den schweren Schneefällen am Japanischen Meer sichern Gärtner im Kenroku-en jahrhundertealte Kiefernäste mit Seilen ab. Meister Ota arbeitet in einem Rhythmus, der nicht auf Schnelligkeit setzt, sondern auf das wiederholte Kalibrieren der Seilspannung vor jedem Knoten. Eine Betrachtung über Handwerksroutine als mentales Schutzschild gegen Hetze.",
-      "hook": "Der Geruch von feuchtem Reisstroh mischt sich mit dem harzigen Dampf gebrochener Kiefernnadeln.",
+      "topic": "Die Schicht im Drahtseilschacht: Don Emilios Mehlritual am Cerro Polanco in Valparaíso",
+      "angle": "Im chilenischen Hochsommer kühlen die Maschinisten der historischen Schrägaufzüge ihre Hände nicht mit Wasser, sondern reinigen sie mit trockenem Maisgrieß und Zitrusschalen. Emilio koppelt seine Arbeitsunterbrechungen nicht an Vorgaben aus der Verwaltung, sondern an den Schmierzyklus der Umlenkrolle. Wir betrachten ein Arbeitstempo, das Pausen als rein mechanische Notwendigkeit begreift.",
+      "hook": "Das feine Knirschen von Maisgrieß zwischen ölverschmierten Fingerknöcheln riecht nach getrockneter Zitrone und heißem Schmierfett.",
       "forbidden": [
-        "Zen-Gelassenheit",
-        "fernöstliche Weisheit"
+        "Pittoreske Stadt",
+        "Künstlerhochburg Valparaíso"
       ],
-      "feeling": "Die beruhigende Schwere einer griffigen Hanfschlinge in der geschlossenen Handfläche spüren.",
-      "image_query": "japanese garden pine tree winter ropes",
-      "published": true,
-      "published_at": "2026-12-07T16:48:01"
+      "feeling": "Ein trockenes, griffiges Reiben auf den Handflächen und der Wunsch, den eigenen Tag nach Werkstoffen statt nach Terminkalendern zu gliedern.",
+      "image_query": "funicular elevator cable industrial mechanics"
     },
     {
       "day": 2,
       "weekday": "Dienstag",
       "category": "Kochen/Essen",
-      "topic": "Das Geräusch von Granatapfelkernen auf gebranntem Ton: Zeytoon Parvardeh in Rasht",
-      "angle": "Am Sabzeh Meydan zerkleinert Morteza wilde Granatäpfel und Walnüsse in einer unglasierten Gamaj-Schale zu einer tiefbraunen Paste für marinierte Oliven. Das Gericht gelingt nur, wenn die Hände kühl bleiben und der Reibestein die Walnüsse nicht ölig quetscht, sondern trocken bricht. Ein Blick auf die Geduld hinter der gilakischen Winterküche.",
-      "hook": "Der herbe, fast metallische Saft zerplatzender wilder Granatäpfel spritzt gegen den kalten, unglasierten Rand der Tonschale.",
+      "topic": "Der schwere Schaum aus Hirse: Wie Hakan im Winterkeller von Vefa Boza schlägt",
+      "angle": "Wenn der Bosporuswind feuchte Kälte in die Altstadtgassen drückt, beginnt im Istanbuler Stadtteil Vefa das Aufschlagen fermentierter Hirse. Boza ist kein schnelles Getränk, sondern ein drei Tage gereiftes Schutzschild gegen den Frost. Wir dokumentieren Hakans Handgriffe am offenen Bottich und das exakte Zusammenspiel von Getreidesäure und gerösteten Kichererbsen.",
+      "hook": "Der herbe, säuerlich-süße Dampf von fermentierter Hirse legt sich wie ein feuchter Film gegen die kalten Kacheln der Stube.",
       "forbidden": [
-        "orientalisches Märchen",
-        "Gewürzparadies"
+        "Geheimnisvoller Orient",
+        "Basar-Zauber"
       ],
-      "feeling": "Das kühle Zusammenziehen der Mundwinkel nach dem ersten Löffel herb-saurer Walnusspaste.",
-      "image_query": "clay bowl crushed walnuts pomegranate seeds",
-      "published": true,
-      "published_at": "2026-12-08T16:28:56"
+      "feeling": "Eine samtige, wärmende Schwere am Gaumen und der beruhigende Duft von geröstetem Getreide nach einem Gang durch Nieselregen.",
+      "image_query": "traditional fermented drink copper bowl"
     },
     {
       "day": 3,
       "weekday": "Mittwoch",
       "category": "Reise",
-      "topic": "Rußige Buchrücken unter der Petroleumlampe: Die Werkstatt von Meister Taha in Kairo",
-      "angle": "Im Gassengewirr von Darb al-Ahmar glättet ein Papierrestaurator brüchige Dokumente aus mamlukischer Zeit mit selbstgekochtem Weizenstärkekleister. Während der Dezemberwind durch die Holzgitter weht, zeigt Tahas Umgang mit zerrissenen Rändern, wie Widerstandskraft gegen den Verfall im Kleinsten organisiert wird.",
-      "hook": "Getrockneter Weizenkleister riecht nach altem Brot und feuchtem Staub, bevor das schwere Glätteisen auf das Papier sinkt.",
+      "topic": "Zehn Meter Kies vor der Brandung: Keiths Winde am Geröllstrand von Dungeness",
+      "angle": "An der Kieselküste von Kent liegen die Fischerboote nicht in geschützten Becken, sondern auf offenem Geröll. Keith zieht seinen Kutter bei ablaufendem Wasser mit einer betagten Traktorwinde über gefrorenen Flintstein an Land. Die Reportage zeigt eine Landschaft, die nur durch Zugkraft, Drahtseile und das genaue Abpassen der Tide bewohnbar bleibt.",
+      "hook": "Salzkrusten splittern auf gefrorenem Kieselstein, als die schwere Eisenkette mit dumpfem metallischem Klacken straffgezogen wird.",
       "forbidden": [
-        "Tausendundeine Nacht",
-        "Stadt der Kontraste"
+        "Raue Schönheit",
+        "Ende der Welt"
       ],
-      "feeling": "Den samtigen, spröden Widerstand jahrhundertealten Büttenpapiers unter den Kuppen der Finger tasten.",
-      "image_query": "antique book restoration paper workshop",
-      "published": true,
-      "published_at": "2026-12-09T18:46:25"
+      "feeling": "Das vibrierende Ziehen eines stählernen Drahtseils in den Unterarmen und der bittere Geschmack von kaltem Meersalz auf den Lippen.",
+      "image_query": "shingle beach fishing boat winch"
     },
     {
       "day": 4,
       "weekday": "Donnerstag",
       "category": "Work-Life Balance",
-      "topic": "Der Griffwechsel am Falzbein: Buchbinderin Claires Vierzig-Seiten-Takt in Lyon",
-      "angle": "In der Rue Sainte-Hélène bricht Buchbinderin Claire hunderte Druckbogen am Tag von Hand. Um Sehnenscheidenentzündungen zu verhindern, unterbricht sie die Bewegung nach exakt einer Lage, legt das polierte Rinderknochen-Falzbein ab und streckt die Finger flach auf das Eichenholz.",
-      "hook": "Das trockene Knacken von dichtem Büttenpapier unter der geschliffenen Knochenkante hallt im kühlen Werkraum wider.",
+      "topic": "Die Ruhe der Pinzette: Philippes Kaltlufttakt in den Werkstätten von Le Locle",
+      "angle": "Das millimetergenaue Richten einer Unruhspirale verzeiht keinen Herzschlag über normalem Ruhepuls. Im Schweizer Jura tritt Uhrmacher Philippe vor jeder Feinmontage für exakt dreißig tiefe Atemzüge auf die unbedachte Holzterrasse in den Neuschnee. Wir untersuchen die bewusste Nutzung von Kältereizen als Werkzeug zur körperlichen Selbstregulation im Präzisionshandwerk.",
+      "hook": "Klirrend kalte Bergluft brennt in den Lungenflügeln, bevor die Werkstatttür wieder geräuschlos ins Messingschloss fällt.",
       "forbidden": [
-        "Slow Living",
-        "digitale Auszeit"
+        "Schweizer Präzision",
+        "Uhrmacherkunst der Spitzenklasse"
       ],
-      "feeling": "Das sofortige Nachlassen der Spannung in den Sehnen des Unterarms spüren.",
-      "image_query": "bookbinding bone folder paper folding",
-      "published": true,
-      "published_at": "2026-12-10T20:43:41"
+      "feeling": "Die glasklare, unaufgeregte Konzentration nach einem Kälteschock und das augenblickliche Nachlassen von körperlicher Unruhe.",
+      "image_query": "watchmaker atelier tools window snow"
     },
     {
       "day": 5,
       "weekday": "Freitag",
       "category": "Kochen/Essen",
-      "topic": "Ein stumpfes Messer für die schwarze Muschel: Don Teodoros Schale in Surquillo",
-      "angle": "Im feuchten Frühsommer von Lima öffnet Teodoro am Stand des Mercado Surquillo Conchas Negras aus den Mangroven von Tumbes. Die Kunst liegt darin, das tiefschwarze Innenwasser vollständig im Napf aufzufangen, bevor Limettensaft und Rocoto-Chili das Muschelfleisch innerhalb weniger Sekunden garen.",
-      "hook": "Ein eisiger, tintenschwarzer Tropfen Meerwasser trifft auf die Zunge, gefolgt von der beißenden Frische aufgeschnittener Limetten.",
+      "topic": "Schwarzer Sesam im Ingwersirup: Frau Nguyễns Kupferschale in der Hàng Giầy",
+      "angle": "Der Hanoier Dezemberkälte begegnen die Händler der Altstadt mit gezielter thermischer Nahrung. In der Hàng Giầy formt Frau Nguyễn Klöße aus Klebreisteig, füllt sie mit zerkleinertem schwarzem Sesam und gart sie in dickflüssigem Ingwersirup. Ein Blick auf ein Schmorgericht, das zeigt, wie Schärfe und Viskosität als Kälteschutz im Stadtalltag funktionieren.",
+      "hook": "Scharfer, heißer Ingwerdampf beißt in den Nasenflügeln, während dunkler Rohrzucker leise am Boden des Kupferkessels perlt.",
       "forbidden": [
-        "Foodie-Himmel",
-        "Geschmacksexplosion"
+        "Fernöstliche Garküche",
+        "Asiatisches Streetfood-Paradies"
       ],
-      "feeling": "Den salzigen, mineralischen Schock eiskalten Pazifikwassers tief im Rachen schmecken.",
-      "image_query": "fresh black clams ceviche preparation",
-      "published": true,
-      "published_at": "2026-12-11T21:50:51"
+      "feeling": "Ein brennend warmes Glühen im Brustkorb und die klebrige, nussige Dichte von warmem Sesam auf der Zunge.",
+      "image_query": "vietnamese ginger dessert boiling pot"
     },
     {
       "day": 6,
       "weekday": "Samstag",
       "category": "Reise",
-      "topic": "Bitterer Rauch über feuchtem Kopfsteinpflaster: Die Kräuteröfen der Xichang Street in Taipeh",
-      "angle": "Im klammen Winterregen von Wanhua stehen gusseiserne Kessel vor den Läden der Kräutergasse, in denen Angelikawurzeln und Bitterrinde über Stunden auskochen. Anwohner holen sich Sud in Thermoskannen gegen die Feuchtigkeit in den Knochen, während der Rauch tief zwischen den Markisen hängt.",
-      "hook": "Schwefeliger Dampf von kochender Angelikawurzel schlägt schwer und warm gegen die nasskalten Wangen.",
+      "topic": "Sandstein gegen die Hitze: Nickels unterirdische Stille im Dugout von Coober Pedy",
+      "angle": "Während im südaustralischen Hochsommer die Luft über den Abraumhalden flirrt, gräbt Nickel seit Jahren an seiner privaten Bibliothek im Fels. Das dichte Sedimentgestein dämpft Außengeräusche vollständig ab und hält die Temperatur ohne Strom auf angenehmem Niveau. Ein Text über die Flucht vor Wüstenhitze und Reizüberflutung in die geologische Tiefe.",
+      "hook": "Roter, mehliger Staub schmeckt trocken nach Eisenoxid, während die massive Felswand die sengende Wüstenhitze vollkommen verschluckt.",
       "forbidden": [
-        "fernöstliche Magie",
-        "Asien hautnah"
+        "Verrückte Outback-Stadt",
+        "Schatzsucher-Abenteuer"
       ],
-      "feeling": "Die klamme Winterkälte auf der Stirn spüren, während heißer Kräuterdampf die Lungen weitet.",
-      "image_query": "traditional herbal apothecary steam street",
-      "published": true,
-      "published_at": "2026-12-12T20:32:22"
+      "feeling": "Die plötzliche Kühle von feuchtem Felsgestein auf heißer Stirn und das Ausbleiben jedes zivilisatorischen Hintergrundrauschens.",
+      "image_query": "underground dugout room sandstone walls"
     },
     {
       "day": 7,
       "weekday": "Sonntag",
-      "category": "Reise",
-      "topic": "Zinkblech gegen die Schneewehe: Der Pfad hinter der Blauen Kirche von Seyðisfjörður",
-      "angle": "Im Dezember erreicht kein direkter Sonnenstrahl den Grund des ostisländischen Fjords. Entlang der stählernen Lawinenfangwände am Berghang überprüft Wegewart Einar die Verwehungen und zeigt, wie eine isolierte Gemeinschaft ihre Tage nach Windrichtung und Schneedichte statt nach Helligkeit strukturiert.",
-      "hook": "Das harte Klatschen von angefrorenem Firn gegen geriffeltes Zinkblech unterbricht die lautlose Schwere des Tals.",
+      "category": "Work-Life Balance",
+      "topic": "Drei Steine vor der Rast: Marcos Trockenmauer-Rhythmus im Tal von Itria",
+      "angle": "Wer im apulischen Winter Mauern ohne Zement setzt, darf seine Unterarme nicht überlasten. Marco verlegt auf den Hängen von Cisternino genau drei schwere Fundamentkalksteine, bevor er das Setzeisen ablegt und sich auf den Holzschemel setzt. Wir beleuchten ein Arbeitsprinzip, bei dem Erholung kein Zugeständnis an die Erschöpfung ist, sondern Teil des Konstruktionsplans.",
+      "hook": "Feuchte Kalksteinbrocken raspeln dumpf an zerschlissenem Handschuhleder, begleitet vom fernen Klappern karger Olivenzweige im Winterwind.",
       "forbidden": [
-        "magische Polarnacht",
-        "Winterwunderland"
+        "Malerische Trulli",
+        "Mediterrane Idylle"
       ],
-      "feeling": "Den dumpfen, sicheren Stand fester Sohlen auf vereistem Geröll unter einer drückenden Wolkendecke.",
-      "image_query": "iceland fjord wooden church winter snow",
-      "published": true,
-      "published_at": "2026-12-13T19:49:10"
+      "feeling": "Das dumpfe, fugenlose Einrasten zweier rauer Steinblöcke und das bewusste Ausatmen, während die Hände ruhen dürfen.",
+      "image_query": "dry stone wall building countryside"
     }
   ]
 }
