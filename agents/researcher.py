@@ -1,7 +1,7 @@
 # agents/researcher.py
-# Agent 1: Recherche – holt per modellunabhängiger Websuche (websearch.py)
-# belegte Fakten & Quellen. Kein serverseitiges Search-Tool des LLM nötig,
-# damit funktioniert jeder Provider/ein Modell (auch Gemma).
+# Agent 1: Recherche – primär über die native Web-Suche des LLM (Gemini
+# Grounding, llm_client.chat(web_search=True)), ergänzt um die
+# modellunabhängige Websuche (websearch.py) als Kontext-Material.
 # Output: {"research": str, "sources": [str]}
 import websearch
 
@@ -20,23 +20,29 @@ def _queries(topic: str, context: str) -> list[str]:
 
 
 def run(topic: str, context: str) -> dict:
-    bundle, sources = websearch.research_queries(_queries(topic, context))
+    bundle, search_sources = websearch.research_queries(_queries(topic, context))
 
     brief = RESEARCH_BRIEF.format(
         topic=topic, context=context, search_results=bundle,
     )
 
-    research, _ = llm_client.chat(
+    research, grounded = llm_client.chat(
         model=RESEARCH_MODEL,
         system=RESEARCH_SYSTEM,
         messages=[{"role": "user", "content": brief}],
         max_tokens=MAX_TOKENS,
+        web_search=True,
     )
 
     if not research:
         research = bundle  # Notfall: Rohmaterial weiterreichen
 
-    # Fallback: URLs im Freitext, falls die Suche nichts geliefert hat
+    sources: list[str] = []
+    for url in grounded + search_sources:
+        if url and url not in sources:
+            sources.append(url)
+
+    # Fallback: URLs im Freitext, falls beide Suchen nichts geliefert haben
     if not sources:
         sources = llm_client.extract_urls(research)
 
