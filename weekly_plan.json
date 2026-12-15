@@ -14,7 +14,9 @@
         "Kälterekord"
       ],
       "feeling": "Die Beruhigung, die entsteht, wenn man unveränderliche äußere Umstände mit stoischer Präzision hinnimmt.",
-      "image_query": "tram tracks frost winter helsinki"
+      "image_query": "tram tracks frost winter helsinki",
+      "published": true,
+      "published_at": "2026-12-15T23:16:44"
     },
     {
       "day": 2,
