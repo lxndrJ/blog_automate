@@ -46,7 +46,9 @@
         "unberührte Wildnis"
       ],
       "feeling": "Das Gefühl von feinem, öligem Holzstaub auf den Handflächen und die Weite eines spiegelglatten Flusslaufs.",
-      "image_query": "wooden boat workshop river dock"
+      "image_query": "wooden boat workshop river dock",
+      "published": true,
+      "published_at": "2026-12-16T01:00:27"
     },
     {
       "day": 4,
