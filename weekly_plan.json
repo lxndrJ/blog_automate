@@ -62,7 +62,9 @@
         "Azulejo-Zauber"
       ],
       "feeling": "Das Loslassen des eigenen Termindrucks zugunsten des natürlichen Takts eines Werkstoffs.",
-      "image_query": "restoring antique ceramic tiles workshop"
+      "image_query": "restoring antique ceramic tiles workshop",
+      "published": true,
+      "published_at": "2026-12-17T11:33:32"
     },
     {
       "day": 5,
