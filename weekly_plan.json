@@ -78,7 +78,9 @@
         "Geheimrezept"
       ],
       "feeling": "Die schwere, wohlige Wärme eines offenen Holzfeuers, das lange in den Kleidern und auf der Haut nachhallt.",
-      "image_query": "drying red peppers hanging smokehouse"
+      "image_query": "drying red peppers hanging smokehouse",
+      "published": true,
+      "published_at": "2026-12-18T11:05:53"
     },
     {
       "day": 6,
