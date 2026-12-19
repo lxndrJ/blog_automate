@@ -94,7 +94,9 @@
         "Basar-Trubel"
       ],
       "feeling": "Die tröstende Schwere von dichtem Wollstoff, der den klammen Wind einer Hafenstadt vollständig aussperrt.",
-      "image_query": "tailor workshop wool fabric alley"
+      "image_query": "tailor workshop wool fabric alley",
+      "published": true,
+      "published_at": "2026-12-19T10:34:54"
     },
     {
       "day": 7,
