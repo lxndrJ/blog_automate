@@ -110,7 +110,9 @@
         "Weihnachtswunder"
       ],
       "feeling": "Die kühle Klarheit und Ruhe, die sich einstellt, wenn benutzte Werkzeuge sauber aufgereiht an ihrem Platz liegen.",
-      "image_query": "wood carving chisel sharpening stone"
+      "image_query": "wood carving chisel sharpening stone",
+      "published": true,
+      "published_at": "2026-12-20T10:43:08"
     }
   ]
 }
