@@ -1,118 +1,104 @@
 {
-  "week": "2026-W51",
-  "generated_at": "2026-12-14T20:20:07",
+  "week": "2026-W52",
+  "generated_at": "2026-12-21T11:27:38",
   "slots": [
     {
       "day": 1,
       "weekday": "Montag",
       "category": "Work-Life Balance",
-      "topic": "Schmiere gegen Frost: Wie Pekka die Weichen von Hakaniemi im Takt hält",
-      "angle": "Wenn die Kälte die finnischen Schienen erstarren lässt, regelt kein Computer, sondern handgeführtes Schmierfett den Verkehrsfluss. Der Text analysiert Pekkas Arbeitsrhythmus, der nicht von Hektik, sondern von den Temperaturkurven des gefrorenen Stahls diktiert wird. Eine Lektion über stoische Gelassenheit durch bedingungslose Anpassung an Naturgesetze.",
-      "hook": "Der spitze, metallische Schlag eines Schienenkratzers hallt über den gefrorenen Asphalt von Hakaniemi, gefolgt vom zähen Schmatzen frischen Schmierfetts.",
+      "topic": "Die Daumenbreite Abstand: Mate-Ritual und Feierabendgang an der Rambla Sur in Montevideo",
+      "angle": "Am Río de la Plata verlässt man nach Dienstschluss nicht hastig das Büro, sondern klemmt sich die Thermoskanne unter die Achsel und läuft gegen den warmen Südwasserwind an. Der Text blickt auf die ungeschriebene Regel, die Arbeit erst dann als beendet zu erklären, wenn die Yerba zum zweiten Mal bitter nachgespült wurde. In der staubigen Sommerhitze der letzten Dezemberwoche wird dieser Gang zur kollektiven Entschleunigung einer ganzen Stadt.",
+      "hook": "Kochend heißes Wasser trifft auf staubtrockene Yerba-Blätter, und ein schwerer, grasiger Dampf steigt in die windstille Dämmerung der Calle Ciudadela.",
       "forbidden": [
-        "Sisu-Kult",
-        "Kälterekord"
+        "Tango-Nostalgie",
+        "Südamerikanisches Temperament"
       ],
-      "feeling": "Die Beruhigung, die entsteht, wenn man unveränderliche äußere Umstände mit stoischer Präzision hinnimmt.",
-      "image_query": "tram tracks frost winter helsinki",
-      "published": true,
-      "published_at": "2026-12-15T23:16:44"
+      "feeling": "Das warme, raue Leder einer Thermoskanne unter dem gebeugten Unterarm und der Entschluss, heute keinen Gedanken mehr an die Arbeit zu verschwenden.",
+      "image_query": "man drinking mate rambla montevideo"
     },
     {
       "day": 2,
       "weekday": "Dienstag",
       "category": "Kochen/Essen",
-      "topic": "Zwischen Basalt und Schaum: Doña Silvias Tejate-Schale in San Andrés Huayapam",
-      "angle": "In der trockenen Dezemberhitze Oaxacas wird das vorspanische Mais-Kakao-Getränk Tejate ausschließlich mit Muskelkraft aufgeschlagen. Die Betrachtung seziert die physikalische Präzision, mit der geröstete Mameykerne und Kakaoblüten Fettmoleküle an der Schalenoberfläche binden. Ein Plädoyer für Zubereitungstechniken, die keine Abkürzung durch Maschinen dulden.",
-      "hook": "Kaltes, mehlfeuchtes Kakaopulver klebt zwischen den Fingerknöcheln, während der Duft von gerösteten Mameykernen wie süßer Tabak über den Reibestein steigt.",
+      "topic": "Zwölf Stunden ohne Zucker: Maria kocht Silvoiză im Kupferkessel von Breb",
+      "angle": "In den Holzhäusern der Maramureș wird die Spätherbsternte vor den Feiertagen auf ihre reinste Substanz eingekocht: dickes Zwetschgenmus, das pausenlos mit einem Holzspatel gewendet werden muss, um nicht am Kupferboden anzusetzen. Der Text porträtiert die Ausdauer einer rhythmischen Handbewegung, die Nachbarn um das Feuer versammelt und völlig ohne Süßungsmittel auskommt. Ein Gegenentwurf zur überzuckerten Festtagsbäckerei.",
+      "hook": "Dunkellila Rauch beizt die Augen, während am Kesselrand eine zähe, fruchtsaure Kruste aus langsam karamellisierenden Zwetschgen erstarrt.",
       "forbidden": [
-        "Göttertrank",
-        "authentisches Mexiko"
+        "Dracula-Klischees",
+        "Malerisches Osteuropa"
       ],
-      "feeling": "Das seidige, kühle Prickeln eines dichten Schaums auf der Zunge an einem staubigen Nachmittag.",
-      "image_query": "traditional mexican clay bowl foam",
-      "published": true,
-      "published_at": "2026-12-15T23:18:41"
+      "feeling": "Den klebrigen Widerstand eines schweren Holzpaddels in kochendem Fruchtmus und die wohlige Erschöpfung nach stundenlangem Stehen am offenen Buchenfeuer.",
+      "image_query": "copper cauldron fruit jam boiling"
     },
     {
       "day": 3,
       "weekday": "Mittwoch",
       "category": "Reise",
-      "topic": "Der Duft von feuchtem Kiefernholz: Bootsbauer an der Flussbiegung von Franklin",
-      "angle": "Während der Norden friert, behauen Handwerker am tasmanischen Huon River im milden Südsommer jahrhundertealte Huon-Kiefern für traditionelle Arbeitskutter. Abseits der Galerien von Hobart zeigt der Blick auf die Helling eine Bootsbauschule, die ohne Baupläne nur nach Strahlungslinien und Augenmaß arbeitet. Eine Nahaufnahme handwerklicher Raumaneignung zwischen Flussufer und Regenwald.",
-      "hook": "Der herbe, terpentinartige Geruch von frisch behauenem Kiefernholz schneidet durch die feuchte Sommerbrise am Schilfufer des Huon River.",
+      "topic": "Zwischen Fluss und Atlantikgischt: Die Netzbinder an der Nordspitze der Île de Saint-Louis",
+      "angle": "Wo der Senegal-Strom auf den tosenden Ozean trifft, ist die Kolonialarchitektur längst vom Salz zerfressen, doch auf den Sandbänken von Guet Ndar herrscht höchste Konzentration. Der Text begleitet Fischer, die vor den ersten Winterstürmen zerrissene Nylonmaschen mit glattpolierten Hornnadeln reparieren, abseits jeder Reiseprospekt-Nostalgie. Es ist eine Erkundung des fragilen Gleichgewichts zwischen stürmischem Meer und millimetergenauer Handarbeit.",
+      "hook": "Nasses Nylon schneidet lautlos durch getrockneten Meeresschlick, während die Hornspule im Takt der Brandung gegen das rissige Holz der Piroge schlägt.",
       "forbidden": [
-        "Ende der Welt",
-        "unberührte Wildnis"
+        "Kolonialer Charme",
+        "Afrikanische Farbenpracht"
       ],
-      "feeling": "Das Gefühl von feinem, öligem Holzstaub auf den Handflächen und die Weite eines spiegelglatten Flusslaufs.",
-      "image_query": "wooden boat workshop river dock",
-      "published": true,
-      "published_at": "2026-12-16T01:00:27"
+      "feeling": "Raue Fingerkuppen, die über steife Plastikmaschen gleiten, und der metallische Geschmack von aufgewirbeltem Salzdunst auf den Lippen.",
+      "image_query": "fisherman mending nets wooden boat senegal"
     },
     {
       "day": 4,
       "weekday": "Donnerstag",
       "category": "Work-Life Balance",
-      "topic": "Der Reifegrad des Kalks: Warum Rui in Bonfim Pausen nach dem Mörtel taktet",
-      "angle": "Im feuchten Atlantikwinter Portos bindet hydraulischer Kalk bei der Fassadenrestaurierung nur in wetterabhängigen Phasen ab. Restaurator Rui richtet seinen Arbeitstag nicht nach einer Stechuhr aus, sondern nutzt das Ansteifen des Mörtels als Taktgeber für Pausen und Neuausrichtung. Das Porträt eines Alltags, der Materialeigenschaften als Schutz vor Überarbeitung versteht.",
-      "hook": "Das feine Knirschen von zerkleinertem Ziegelmehl unter der Stahlkelle stoppt genau in dem Moment, in dem der feuchte Mörtel seinen Glanz verliert.",
+      "topic": "Das Einhalten der Dämpfzeit: Schlittenbauer Domenic und der Buchenholztakt von Bergün",
+      "angle": "Im Albulatal biegt man Kufen nicht mit roher Kraft, sondern mit Geduld: Wenn das Eschenholz aus dem Dampfkasten gezogen wird, bleiben genau neunzig Sekunden für die Form, danach folgt tagelanges Ruhenlassen. Der Text untersucht, wie dieses strikte Warten das Zeitempfinden des Handwerkers formt und warum erzwungene Pausen die einzige Möglichkeit sind, Faserbrüche zu verhindern. Mitten in den Feiertagen entsteht so ein Plädoyer für das Nichtstun als Werkstoffpflege.",
+      "hook": "Heißer Dampf riecht nach feuchter Esche und schlägt als kühler Kondensfilm auf die schwere Eisenbiegeform nieder.",
       "forbidden": [
-        "portugiesische Melancholie",
-        "Azulejo-Zauber"
+        "Winterwunderland",
+        "Schweizer Gemütlichkeit"
       ],
-      "feeling": "Das Loslassen des eigenen Termindrucks zugunsten des natürlichen Takts eines Werkstoffs.",
-      "image_query": "restoring antique ceramic tiles workshop",
-      "published": true,
-      "published_at": "2026-12-17T11:33:32"
+      "feeling": "Das spürbare Nachlassen von Muskelspannung in den Unterarmen, sobald das Holz fest in den Zwingen sitzt und absolut nichts mehr getan werden kann.",
+      "image_query": "wood bending workshop artisan tools"
     },
     {
       "day": 5,
       "weekday": "Freitag",
       "category": "Kochen/Essen",
-      "topic": "Auf glimmendem Eichensporn: Paprikadörren in den Scheunen von Variko",
-      "angle": "Vor der Wintersonnenwende hängen in den halboffenen Holzscheunen Westmakedoniens zehntausende Florina-Schoten über schwelendem Holz. Der Text folgt Bäuerin Eleni, die Schärfe und Fruchtfleisch nur durch winzige Luftzugveränderungen an den Bodenklappen steuert. Eine Dokumentation über das langsame Trocknen als Gegenentwurf zur industriellen Dehydrierung.",
-      "hook": "Beißender Rauch von feuchter Eichenrinde kriecht in die Wollkleidung, während die prallen Paprikahäute über den Bodenrosten lautlos Falten werfen.",
+      "topic": "Drei gequetschte Stängel Zitronengras: Bà Vans Winterbrühe an der Kim-Long-Straße in Huế",
+      "angle": "Wenn der feine Monsunregen tagelang über die alte Kaiserstadt zieht, kocht Bà Van ihre Brühe für Bún bò nicht mit plakativer Schärfe, sondern balanciert fermentierte Garnelenpaste und Rinderknochen gegen die klamme Kälte aus. Der Text seziert das sorgfältige Abschöpfen des Fonds an ihrem niedrigen Gehsteigstand, wo Arbeiter auf Plastikhockern sitzen, ohne miteinander zu sprechen. Eine Nahaufnahme von Brühe als essbarem Schutzraum.",
+      "hook": "Das dumpfe Bersten zäher Zitronengrasstängel unter einem rostfreien Hackbeil hallt von den nassen Ziegeln der Veranda wider.",
       "forbidden": [
-        "Balkan-Romantik",
-        "Geheimrezept"
+        "Streetfood-Paradies",
+        "Exotische Geschmacksexplosion"
       ],
-      "feeling": "Die schwere, wohlige Wärme eines offenen Holzfeuers, das lange in den Kleidern und auf der Haut nachhallt.",
-      "image_query": "drying red peppers hanging smokehouse",
-      "published": true,
-      "published_at": "2026-12-18T11:05:53"
+      "feeling": "Das scharfe, tiefe Kribbeln auf den Lippen nach dem ersten Löffel kochend heißer Rinderbrühe an einem nasskalten Wintermorgen.",
+      "image_query": "steaming soup broth street stall pot"
     },
     {
       "day": 6,
       "weekday": "Samstag",
       "category": "Reise",
-      "topic": "Dicker Loden gegen den Levante: Die Wolltuchschneider der Rue des Siaghines",
-      "angle": "Wenn der feuchte Ostwind im Dezember durch die Steingassen von Tanger zieht, beginnt in den Nischen der Rue des Siaghines der Zuschnitt schwerer Djellabas. Die Reportage porträtiert Schneider Driss, der die Schnittmuster mit schweren Eisenscheren ohne Vorzeichnung direkt im dichten Wollstoff anlegt. Eine Stadtbeobachtung, die das maritime Mikroklima über die Funktionalität traditioneller Kleidung erschließt.",
-      "hook": "Eine böige, salzige Kälte drückt das gelbliche Licht einer nackten Glühbirne gegen die rissigen Kalkwände der Schneidernische.",
+      "topic": "Das Schleifen des Salzes: Der Küstenbeobachter an den Sandsteinbänken von Yesnaby",
+      "angle": "Auf den schottischen Orkney-Inseln gibt es im späten Dezember kaum Tageslicht, dafür unablässigen Nordatlantik-Wind, der den roten Sandstein abschmirgelt. Der Artikel begleitet einen Küstenvermesser, der die Klippenkanten nach den ersten Winterorkanen auf Abbrüche prüft und die Einsamkeit der Brandungspfeiler dokumentiert. Ein Reisebericht über eine Landschaft, die den Menschen völlig ignoriert und gerade dadurch eine seltene Ruhe stiftet.",
+      "hook": "Eisige Gischtfetzen zischen durch die tiefen Felsspalten empor und legen sich als klebrige, weiße Salzkruste über die gewachste Baumwolljacke.",
       "forbidden": [
-        "Zauber des Orients",
-        "Basar-Trubel"
+        "Magische Highlands",
+        "Rau aber herzlich"
       ],
-      "feeling": "Die tröstende Schwere von dichtem Wollstoff, der den klammen Wind einer Hafenstadt vollständig aussperrt.",
-      "image_query": "tailor workshop wool fabric alley",
-      "published": true,
-      "published_at": "2026-12-19T10:34:54"
+      "feeling": "Den tauben Druck des Gegenwinds gegen den Brustkorb und die plötzliche Gedankenstille, wenn das Donnern der Brecher alles übertönt.",
+      "image_query": "crashing winter waves sea cliff storm"
     },
     {
       "day": 7,
       "weekday": "Sonntag",
       "category": "Work-Life Balance",
-      "topic": "Der Zug über den Wasserstein: Wie Holzbildhauer Markus in Gröden Werkzeug abzieht",
-      "angle": "Vor den Feiertagen verlässt Bildhauer Markus im Grödnertal seine Werkbank erst, wenn alle Hohlbeitel auf nassem Schiefer abgezogen sind. Der Beitrag beschreibt, wie dieser monotone, präzise Vorgang als kognitive Grenze dient, die den Arbeitsrausch des Tages beendet und den Geist leert. Ein Lehrstück über physische Übergangsrituale zum Schutz der mentalen Regeneration.",
-      "hook": "Das nasse, rhythmische Schaben einer Klinge auf feinkörnigem Stein dämpft das Knarren der gefrorenen Werkstattdielen vollständig ab.",
+      "topic": "Die Glut unter dem Webrahmen: Wie Mulugeta in Shiro Meda das Tagesende erzwingt",
+      "angle": "Am Hang des Mount Entoto in Addis Abeba sitzen die Baumwollweber in offenen Holzunterständen, bis das Licht zwischen den Eukalyptusstämmen verblasst. Der Beitrag beleuchtet das unumstößliche Ritual, das Webschiffchen zur Seite zu legen, sobald auf der Tonschale die Holzkohle für die Bohnen glimmt – ein harter Schnitt zwischen Akkordlohn und Gemeinschaft. Eine Beobachtung über die Kunst, den Feierabend nicht zu verhandeln.",
+      "hook": "Grüne Kaffeebohnen knistern auf dem geschwärzten Eisenblech, während der schwere Duft von Weihrauchharz den feinen Baumwollstaub der Webstühle verdrängt.",
       "forbidden": [
-        "Alpen-Idyll",
-        "Weihnachtswunder"
+        "Afrikanische Gelassenheit",
+        "Kaffeewiege der Welt"
       ],
-      "feeling": "Die kühle Klarheit und Ruhe, die sich einstellt, wenn benutzte Werkzeuge sauber aufgereiht an ihrem Platz liegen.",
-      "image_query": "wood carving chisel sharpening stone",
-      "published": true,
-      "published_at": "2026-12-20T10:43:08"
+      "feeling": "Das Entspannen der Schultern beim Abstreifen der staubigen Arbeitsschürze und der erste Schluck pechschwarzer Mokka aus einer henkellosen Tonschale.",
+      "image_query": "coffee beans roasting traditional clay stove"
     }
   ]
 }
