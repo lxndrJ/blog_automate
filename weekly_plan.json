@@ -30,7 +30,9 @@
         "Malerisches Osteuropa"
       ],
       "feeling": "Den klebrigen Widerstand eines schweren Holzpaddels in kochendem Fruchtmus und die wohlige Erschöpfung nach stundenlangem Stehen am offenen Buchenfeuer.",
-      "image_query": "copper cauldron fruit jam boiling"
+      "image_query": "copper cauldron fruit jam boiling",
+      "published": true,
+      "published_at": "2026-12-22T12:32:32"
     },
     {
       "day": 3,
