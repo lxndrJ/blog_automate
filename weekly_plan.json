@@ -62,7 +62,9 @@
         "Schweizer Gemütlichkeit"
       ],
       "feeling": "Das spürbare Nachlassen von Muskelspannung in den Unterarmen, sobald das Holz fest in den Zwingen sitzt und absolut nichts mehr getan werden kann.",
-      "image_query": "wood bending workshop artisan tools"
+      "image_query": "wood bending workshop artisan tools",
+      "published": true,
+      "published_at": "2026-12-24T12:17:07"
     },
     {
       "day": 5,
