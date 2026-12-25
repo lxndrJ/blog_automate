@@ -78,7 +78,9 @@
         "Exotische Geschmacksexplosion"
       ],
       "feeling": "Das scharfe, tiefe Kribbeln auf den Lippen nach dem ersten Löffel kochend heißer Rinderbrühe an einem nasskalten Wintermorgen.",
-      "image_query": "steaming soup broth street stall pot"
+      "image_query": "steaming soup broth street stall pot",
+      "published": true,
+      "published_at": "2026-12-25T12:02:15"
     },
     {
       "day": 6,
