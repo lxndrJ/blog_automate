@@ -14,7 +14,9 @@
         "hightech Kontrast"
       ],
       "feeling": "Den metallischen Geruch von warmem Maschinenöl in der Nase und das beruhigende Gefühl einer vollständig geräumten Werkbank.",
-      "image_query": "lathe metal shavings workshop broom"
+      "image_query": "lathe metal shavings workshop broom",
+      "published": true,
+      "published_at": "2026-12-28T14:02:40"
     },
     {
       "day": 2,
