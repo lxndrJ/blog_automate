@@ -1,116 +1,104 @@
 {
-  "week": "2026-W52",
-  "generated_at": "2026-12-21T11:27:38",
+  "week": "2026-W53",
+  "generated_at": "2026-12-28T12:44:51",
   "slots": [
     {
       "day": 1,
       "weekday": "Montag",
       "category": "Work-Life Balance",
-      "topic": "Die Daumenbreite Abstand: Mate-Ritual und Feierabendgang an der Rambla Sur in Montevideo",
-      "angle": "Am Río de la Plata verlässt man nach Dienstschluss nicht hastig das Büro, sondern klemmt sich die Thermoskanne unter die Achsel und läuft gegen den warmen Südwasserwind an. Der Text blickt auf die ungeschriebene Regel, die Arbeit erst dann als beendet zu erklären, wenn die Yerba zum zweiten Mal bitter nachgespült wurde. In der staubigen Sommerhitze der letzten Dezemberwoche wird dieser Gang zur kollektiven Entschleunigung einer ganzen Stadt.",
-      "hook": "Kochend heißes Wasser trifft auf staubtrockene Yerba-Blätter, und ein schwerer, grasiger Dampf steigt in die windstille Dämmerung der Calle Ciudadela.",
+      "topic": "Das Kehren der Messingspäne: Jahresabschluss in den Zerspanungsgassen von Euljiro",
+      "angle": "In den engen Werkstattfluchten Seouls schalten die Feinmechaniker ihre Drehbänke nicht einfach ab, sondern reinigen das Bett nach festem Ablauf mit Rosshaarbesen und Weißöl. Der Text betrachtet diesen peniblen Übergang von der Produktion zur Jahresruhe als bewusste Demarkationslinie gegen den Dauerbetrieb. Er zeigt, wie handwerkliche Ordnung mentale Entlastung schafft, bevor die Stadt für drei Tage erstarrt.",
+      "hook": "Das trockene Scharren einer Borstenbürste über geöltem Gusseisen bricht das dumpfe Dröhnen der nahen U-Bahn-Schächte.",
       "forbidden": [
-        "Tango-Nostalgie",
-        "Südamerikanisches Temperament"
+        "K-Pop-Metropole",
+        "hightech Kontrast"
       ],
-      "feeling": "Das warme, raue Leder einer Thermoskanne unter dem gebeugten Unterarm und der Entschluss, heute keinen Gedanken mehr an die Arbeit zu verschwenden.",
-      "image_query": "man drinking mate rambla montevideo",
-      "published": true,
-      "published_at": "2026-12-21T12:48:55"
+      "feeling": "Den metallischen Geruch von warmem Maschinenöl in der Nase und das beruhigende Gefühl einer vollständig geräumten Werkbank.",
+      "image_query": "lathe metal shavings workshop broom"
     },
     {
       "day": 2,
       "weekday": "Dienstag",
       "category": "Kochen/Essen",
-      "topic": "Zwölf Stunden ohne Zucker: Maria kocht Silvoiză im Kupferkessel von Breb",
-      "angle": "In den Holzhäusern der Maramureș wird die Spätherbsternte vor den Feiertagen auf ihre reinste Substanz eingekocht: dickes Zwetschgenmus, das pausenlos mit einem Holzspatel gewendet werden muss, um nicht am Kupferboden anzusetzen. Der Text porträtiert die Ausdauer einer rhythmischen Handbewegung, die Nachbarn um das Feuer versammelt und völlig ohne Süßungsmittel auskommt. Ein Gegenentwurf zur überzuckerten Festtagsbäckerei.",
-      "hook": "Dunkellila Rauch beizt die Augen, während am Kesselrand eine zähe, fruchtsaure Kruste aus langsam karamellisierenden Zwetschgen erstarrt.",
+      "topic": "Das Knacken der Kalkschale: Seeigel brechen am Steg der Caleta Portales",
+      "angle": "An der Kaikante von Valparaíso zerlegen die Fischer im Südsommer frische Seeigel mit einer stumpfen Klinge direkt über dem Brandungswasser. Die Zubereitung braucht weder Herd noch Gewürze, sondern allein die Fähigkeit, die bittere Membran mit einem Fingerzug vom jodigen Rogen zu trennen. Ein Blick auf eine Esskultur, die Frische nicht lagert, sondern sofort einlöst.",
+      "hook": "Das herbe Jod des aufgeschlagenen Meeresstachels brennt auf rissigen Daumenkuppen, kalt und salzig wie das aufspritzende Pazifikwasser.",
       "forbidden": [
-        "Dracula-Klischees",
-        "Malerisches Osteuropa"
+        "bunte Häuserfassaden",
+        "Boho-Charme"
       ],
-      "feeling": "Den klebrigen Widerstand eines schweren Holzpaddels in kochendem Fruchtmus und die wohlige Erschöpfung nach stundenlangem Stehen am offenen Buchenfeuer.",
-      "image_query": "copper cauldron fruit jam boiling",
-      "published": true,
-      "published_at": "2026-12-22T12:32:32"
+      "feeling": "Das taube, kühle Kribbeln von Meersalz auf den Lippen und die mineralische Schwere von rohem Seeigelrogen.",
+      "image_query": "fresh sea urchin market fisherman"
     },
     {
       "day": 3,
       "weekday": "Mittwoch",
       "category": "Reise",
-      "topic": "Zwischen Fluss und Atlantikgischt: Die Netzbinder an der Nordspitze der Île de Saint-Louis",
-      "angle": "Wo der Senegal-Strom auf den tosenden Ozean trifft, ist die Kolonialarchitektur längst vom Salz zerfressen, doch auf den Sandbänken von Guet Ndar herrscht höchste Konzentration. Der Text begleitet Fischer, die vor den ersten Winterstürmen zerrissene Nylonmaschen mit glattpolierten Hornnadeln reparieren, abseits jeder Reiseprospekt-Nostalgie. Es ist eine Erkundung des fragilen Gleichgewichts zwischen stürmischem Meer und millimetergenauer Handarbeit.",
-      "hook": "Nasses Nylon schneidet lautlos durch getrockneten Meeresschlick, während die Hornspule im Takt der Brandung gegen das rissige Holz der Piroge schlägt.",
+      "topic": "Das Streichen des Walnussöls: Frostschutz am Fuß des Sulaiman-Too",
+      "angle": "Am heiligen Berg in Osch behandeln Steinmetze und Anwohner die porösen Kalksteinschwellen ihrer Innenhöfe vor den Januarschnöen mit eingekochtem Öl aus den Wäldern von Arslanbob. Die Reportage folgt dieser Schutzmaßnahme abseits der Seidenstraßen-Romantik und zeigt, wie ein unscheinbares Baumfett über Generationen hinweg die Substanz von Mauerwerk und Gedächtnis bewahrt.",
+      "hook": "Das zähe Öl riecht nach gerösteten Schalen und dunklem Holz, während es langsam in den rauen, kalkweißen Stein einzieht.",
       "forbidden": [
-        "Kolonialer Charme",
-        "Afrikanische Farbenpracht"
+        "orientalisches Märchen",
+        "Seidenstraßen-Magie"
       ],
-      "feeling": "Raue Fingerkuppen, die über steife Plastikmaschen gleiten, und der metallische Geschmack von aufgewirbeltem Salzdunst auf den Lippen.",
-      "image_query": "fisherman mending nets wooden boat senegal",
-      "published": true,
-      "published_at": "2026-12-23T12:07:02"
+      "feeling": "Die samtige Glätte von tief imprägniertem Kalkstein unter klammen Winterfingern.",
+      "image_query": "stone masonry courtyard winter oil"
     },
     {
       "day": 4,
       "weekday": "Donnerstag",
       "category": "Work-Life Balance",
-      "topic": "Das Einhalten der Dämpfzeit: Schlittenbauer Domenic und der Buchenholztakt von Bergün",
-      "angle": "Im Albulatal biegt man Kufen nicht mit roher Kraft, sondern mit Geduld: Wenn das Eschenholz aus dem Dampfkasten gezogen wird, bleiben genau neunzig Sekunden für die Form, danach folgt tagelanges Ruhenlassen. Der Text untersucht, wie dieses strikte Warten das Zeitempfinden des Handwerkers formt und warum erzwungene Pausen die einzige Möglichkeit sind, Faserbrüche zu verhindern. Mitten in den Feiertagen entsteht so ein Plädoyer für das Nichtstun als Werkstoffpflege.",
-      "hook": "Heißer Dampf riecht nach feuchter Esche und schlägt als kühler Kondensfilm auf die schwere Eisenbiegeform nieder.",
+      "topic": "Das Lösen der Salzkruste: Dienstwechsel an der Schleuse von Oostende",
+      "angle": "Zum Jahreswechsel kontrollieren die Schleusenwärter am Leopoldkanal die Dichtungen des Hubtors und schlagen die Gischtkrusten des Winters mit Messingspachteln ab. Das Stück untersucht den Wechselrhythmus von Wartung und Wachsamkeit an der Schnittstelle zwischen Nordsee und Binnenkanal. Hier dient das mechanische Entkrusten als körperlicher Übergang zwischen Pflicht und Schichtende.",
+      "hook": "Ein metallisches Klingen hallt durch den dichten Nebel, wenn der Spachtel über den nasskalten Schleusenflügel schabt.",
       "forbidden": [
-        "Winterwunderland",
-        "Schweizer Gemütlichkeit"
+        "raue Seemannsromantik",
+        "malerische Küste"
       ],
-      "feeling": "Das spürbare Nachlassen von Muskelspannung in den Unterarmen, sobald das Holz fest in den Zwingen sitzt und absolut nichts mehr getan werden kann.",
-      "image_query": "wood bending workshop artisan tools",
-      "published": true,
-      "published_at": "2026-12-24T12:17:07"
+      "feeling": "Die feuchte Kälte von Nordseenebel auf den Wangen und das schwere Nachlassen von Körperspannung nach harter Arbeit.",
+      "image_query": "lock gate sluice harbor fog"
     },
     {
       "day": 5,
       "weekday": "Freitag",
       "category": "Kochen/Essen",
-      "topic": "Drei gequetschte Stängel Zitronengras: Bà Vans Winterbrühe an der Kim-Long-Straße in Huế",
-      "angle": "Wenn der feine Monsunregen tagelang über die alte Kaiserstadt zieht, kocht Bà Van ihre Brühe für Bún bò nicht mit plakativer Schärfe, sondern balanciert fermentierte Garnelenpaste und Rinderknochen gegen die klamme Kälte aus. Der Text seziert das sorgfältige Abschöpfen des Fonds an ihrem niedrigen Gehsteigstand, wo Arbeiter auf Plastikhockern sitzen, ohne miteinander zu sprechen. Eine Nahaufnahme von Brühe als essbarem Schutzraum.",
-      "hook": "Das dumpfe Bersten zäher Zitronengrasstängel unter einem rostfreien Hackbeil hallt von den nassen Ziegeln der Veranda wider.",
+      "topic": "Die Zähigkeit der Salep-Wurzel: Morgendampf am Fähranleger von Kadıköy",
+      "angle": "Am Neujahrsmorgen rühren die mobilen Händler am Bosporus ihr Salep aus zerstoßenen Knabenkraut-Knollen und Ziegenmilch in schweren Messingkesseln an. Das Geheimnis der Konsistenz liegt im ununterbrochenen Schlagen mit einem flachen Holzpaddel, damit die Stärke nicht am Kesselboden ansetzt. Ein Porträt über ein wärmendes Handwerk, das ohne Zuckerüberfluss und künstliche Verdicker auskommt.",
+      "hook": "Heißer Zimtstaub legt sich trocken auf die Lippen, noch bevor die dickflüssige Milch den Zungengrund berührt.",
       "forbidden": [
-        "Streetfood-Paradies",
-        "Exotische Geschmacksexplosion"
+        "Basar-Zauber",
+        "Stadt auf zwei Kontinenten"
       ],
-      "feeling": "Das scharfe, tiefe Kribbeln auf den Lippen nach dem ersten Löffel kochend heißer Rinderbrühe an einem nasskalten Wintermorgen.",
-      "image_query": "steaming soup broth street stall pot",
-      "published": true,
-      "published_at": "2026-12-25T12:02:15"
+      "feeling": "Die cremige, fast schleimige Wärme eines Getränks, das von innen gegen den Zugwind schützt.",
+      "image_query": "steaming brass kettle winter street"
     },
     {
       "day": 6,
       "weekday": "Samstag",
       "category": "Reise",
-      "topic": "Das Schleifen des Salzes: Der Küstenbeobachter an den Sandsteinbänken von Yesnaby",
-      "angle": "Auf den schottischen Orkney-Inseln gibt es im späten Dezember kaum Tageslicht, dafür unablässigen Nordatlantik-Wind, der den roten Sandstein abschmirgelt. Der Artikel begleitet einen Küstenvermesser, der die Klippenkanten nach den ersten Winterorkanen auf Abbrüche prüft und die Einsamkeit der Brandungspfeiler dokumentiert. Ein Reisebericht über eine Landschaft, die den Menschen völlig ignoriert und gerade dadurch eine seltene Ruhe stiftet.",
-      "hook": "Eisige Gischtfetzen zischen durch die tiefen Felsspalten empor und legen sich als klebrige, weiße Salzkruste über die gewachste Baumwolljacke.",
+      "topic": "Die Spannung im Kokosbast: Die Seildreher von Nedumudy am Pamba-Fluss",
+      "angle": "In den Alappuzha-Backwaters werden Kokosfasern in Brackwassergruben mürbe gelegt und zwischen zwei Holzspindeln zu Tauen für Lastkähne verdrillt. Der Text begleitet eine Familie, die diese zähen Stränge ohne Motorkraft fertigt, und betrachtet den Fluss nicht als Ausflugsidyll, sondern als Transportader und Nasslager. Ein Text über Reibung, Faserstruktur und die Haltbarkeit von Naturmaterial unter Tropenregen.",
+      "hook": "Raue Pflanzenfasern brennen wie Sandpapier über die feuchte Handfläche, während das Holzrad gleichmäßig knarrt.",
       "forbidden": [
-        "Magische Highlands",
-        "Rau aber herzlich"
+        "tropisches Paradies",
+        "Hausboot-Idylle"
       ],
-      "feeling": "Den tauben Druck des Gegenwinds gegen den Brustkorb und die plötzliche Gedankenstille, wenn das Donnern der Brecher alles übertönt.",
-      "image_query": "crashing winter waves sea cliff storm",
-      "published": true,
-      "published_at": "2026-12-26T11:33:37"
+      "feeling": "Trockenes Ziehen in den Handflächen und das dumpfe Pochen beanspruchter Sehnen.",
+      "image_query": "coir rope making river bank"
     },
     {
       "day": 7,
       "weekday": "Sonntag",
       "category": "Work-Life Balance",
-      "topic": "Die Glut unter dem Webrahmen: Wie Mulugeta in Shiro Meda das Tagesende erzwingt",
-      "angle": "Am Hang des Mount Entoto in Addis Abeba sitzen die Baumwollweber in offenen Holzunterständen, bis das Licht zwischen den Eukalyptusstämmen verblasst. Der Beitrag beleuchtet das unumstößliche Ritual, das Webschiffchen zur Seite zu legen, sobald auf der Tonschale die Holzkohle für die Bohnen glimmt – ein harter Schnitt zwischen Akkordlohn und Gemeinschaft. Eine Beobachtung über die Kunst, den Feierabend nicht zu verhandeln.",
-      "hook": "Grüne Kaffeebohnen knistern auf dem geschwärzten Eisenblech, während der schwere Duft von Weihrauchharz den feinen Baumwollstaub der Webstühle verdrängt.",
+      "topic": "Der Zug der Rohhaut: Winterspannung im Eschenholzrahmen von Mile End",
+      "angle": "In einer Werkstatt im Norden Montreals spannt ein Schneeschuhbauer getrocknete Rindssehnen in dampfgebogene Eschenrahmen, bevor die ersten schweren Schneestürme den Mont Royal blockieren. Der Beitrag widmet sich der Geduld beim Knoten: Ein unbedachter Zug verändert das Netz für den ganzen Winter. Ein Blick auf handwerkliche Vorbereitung als Gegenmittel zu digitaler Hetze am Sonntagabend.",
+      "hook": "Das nasse Leder quietscht schneidend gegen das lackierte Holz, als die Zange mit einem Ruck nachsetzt.",
       "forbidden": [
-        "Afrikanische Gelassenheit",
-        "Kaffeewiege der Welt"
+        "Winter Wonderland",
+        "Gemütlichkeit am Kamin"
       ],
-      "feeling": "Das Entspannen der Schultern beim Abstreifen der staubigen Arbeitsschürze und der erste Schluck pechschwarzer Mokka aus einer henkellosen Tonschale.",
-      "image_query": "coffee beans roasting traditional clay stove"
+      "feeling": "Die straffe Elastizität eines gespannten Riemens, der unter dem Daumen wie eine tiefe Basssaite federt.",
+      "image_query": "snowshoe wood frame rawhide craft"
     }
   ]
 }
