@@ -30,7 +30,9 @@
         "Boho-Charme"
       ],
       "feeling": "Das taube, kühle Kribbeln von Meersalz auf den Lippen und die mineralische Schwere von rohem Seeigelrogen.",
-      "image_query": "fresh sea urchin market fisherman"
+      "image_query": "fresh sea urchin market fisherman",
+      "published": true,
+      "published_at": "2026-12-29T13:26:34"
     },
     {
       "day": 3,
