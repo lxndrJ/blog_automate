@@ -46,7 +46,9 @@
         "Seidenstraßen-Magie"
       ],
       "feeling": "Die samtige Glätte von tief imprägniertem Kalkstein unter klammen Winterfingern.",
-      "image_query": "stone masonry courtyard winter oil"
+      "image_query": "stone masonry courtyard winter oil",
+      "published": true,
+      "published_at": "2026-12-30T12:42:06"
     },
     {
       "day": 4,
