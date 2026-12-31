@@ -62,7 +62,9 @@
         "malerische Küste"
       ],
       "feeling": "Die feuchte Kälte von Nordseenebel auf den Wangen und das schwere Nachlassen von Körperspannung nach harter Arbeit.",
-      "image_query": "lock gate sluice harbor fog"
+      "image_query": "lock gate sluice harbor fog",
+      "published": true,
+      "published_at": "2026-12-31T12:59:04"
     },
     {
       "day": 5,
