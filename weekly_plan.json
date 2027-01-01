@@ -78,7 +78,9 @@
         "Stadt auf zwei Kontinenten"
       ],
       "feeling": "Die cremige, fast schleimige Wärme eines Getränks, das von innen gegen den Zugwind schützt.",
-      "image_query": "steaming brass kettle winter street"
+      "image_query": "steaming brass kettle winter street",
+      "published": true,
+      "published_at": "2027-01-01T13:31:22"
     },
     {
       "day": 6,
