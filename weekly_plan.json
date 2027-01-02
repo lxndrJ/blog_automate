@@ -94,7 +94,9 @@
         "Hausboot-Idylle"
       ],
       "feeling": "Trockenes Ziehen in den Handflächen und das dumpfe Pochen beanspruchter Sehnen.",
-      "image_query": "coir rope making river bank"
+      "image_query": "coir rope making river bank",
+      "published": true,
+      "published_at": "2027-01-02T12:01:13"
     },
     {
       "day": 7,
